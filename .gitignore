@@ -1,0 +1,25 @@
+﻿# Rust
+target/
+*.rs.bk
+Cargo.lock
+
+# 密钥/凭据
+*.pem
+*.key
+*.pfx
+config.json
+*roster*.json
+
+# 日志
+*.log
+logs/
+
+# 系统
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# 备份
+*.bak*
+*~

@@ -1,0 +1,273 @@
+{
+  "_meta": {
+    "name": "DNF 假人世界规格（单一数据源）",
+    "version": 1,
+    "updated": "2026-10-29",
+    "purpose": "假人行为/空间/文本/外观的唯一权威配置。任何实现改动都以此文件为准，不再逐次口头确认。",
+    "coord_note": "所有 XY 坐标必须从本地 PVF（Script.pvf 的 town/*.town 等地图文件）提取，公开来源无可靠坐标。下方 zone 的 anchor_npc 仅作簇中心语义锚点，实际坐标由 PVF 导出后回填。",
+    "verified_by_memory": "area 的 type / wmi 已经通过读 df_game_r 进程内存实测，见 spatial_zones.verified_areas"
+  },
+
+  "behavior_rules": {
+    "_source": [
+      "golang 假人系统（dnf.gamerba.com/archiver/tid-9714）：每个假人独立行为节奏；自动移动、普通喊话、喇叭喊话、随机摆摊；摆摊失败自动下线换坐标重试",
+      "台服假人管理系统（pv.paijishu.net/archiver/tid-8046）：一键上线(站街/摆摊/喊话/走路/分解)；可配置各行为比例；上线位置在地图范围内随机",
+      "ACT12 假人版（pv.paijishu.net/thread-80946）：副本门口卖当前副本道具，城镇街道卖全副本材料与消耗品；循环喊话 + 喇叭对骂"
+    ],
+    "states": ["STAND", "WALK", "SHOUT", "SHOUT_HORN", "VENDOR", "DECOMPOSE"],
+    "design": {
+      "per_bot_independent_timer": true,
+      "no_global_sync": true,
+      "comment": "每个假人持有自己的计时器，绝不能全局同步节拍；否则会出现整群同时动作，观感极差。"
+    },
+    "default_weights": {
+      "STAND": 55,
+      "WALK": 20,
+      "SHOUT": 10,
+      "SHOUT_HORN": 3,
+      "VENDOR": 10,
+      "DECOMPOSE": 2,
+      "_comment": "权重可在 gmweb 后台按需调整；上线时按权重决定该假人的「主行为」。"
+    },
+    "timing": {
+      "STAND_sec": [27, 78],
+      "WALK_sec": [3, 10],
+      "WALK_step_ms": 300,
+      "WALK_step_px": [22, 40],
+      "WALK_target_dist_px": [150, 400],
+      "SHOUT_interval_sec": [40, 180],
+      "VENDOR_retry_on_fail": "下线换坐标重连"
+    },
+    "walk_rule": {
+      "no_back_and_forth": true,
+      "comment": "走到随机目标点就停下站街；禁止原路往返、禁止贴边原地踏步。"
+    },
+    "level_gate_rule": {
+      "comment": "副本门口假人等级必须 <= 该副本等级上限；城镇假人等级 >= 城镇准入等级。",
+      "town_min_level": { "1": 1, "2": 3, "3": 13, "4": 37, "5": 42, "6": 55, "7": 50 },
+      "town_min_level_source": "rednf verifyCharacVillage + 内存实测 Village+0x2c"
+    }
+  },
+
+  "spatial_zones": {
+    "_source": [
+      "赫顿玛尔百科：4 城镇区域（市政街/中央广场/旧城区/后街）+ 4 地下城区（格兰之森/格兰之森山麓/月光酒馆/诺斯玛尔），18 名城镇 NPC，17 个副本",
+      "西海岸（dnf.gamerba.com/thread-8835）：2 城镇区域（西海岸商贸区/西海岸魔法师公会）+ 3 地下城区（天空之城/天帷巨兽/亡者峡谷）",
+      "163 交易行文章：天帷巨兽频道 莎兰 旁边摆摊卖专家HP药剂/黄金圣餐/35级以上装备；好地段收益远超普通摊位",
+      "搜狐怀旧文：西海岸港口、赫顿玛尔后街挤满摆摊；后街偏 PK 装备（梵风衣/墨竹手镯/鳞岩护肩）"
+    ],
+    "verified_areas": {
+      "_comment": "以下为 df_game_r 内存实测结果。wmi = m_worldMapIndex(Area+0x08)，<=0 时玩家在该区进地下城会卡进度条；假人不进副本，故不受限。",
+      "1_艾尔文防线": {
+        "level_min": 1,
+        "gate_room": 1,
+        "areas": {
+          "0": { "type": 0, "wmi": -1 },
+          "1": { "type": 1, "wmi": -1, "note": "赛丽亚房间，进人不广播，玩家看不到" },
+          "2": { "type": 4, "wmi": 1, "note": "街道，可进图" }
+        }
+      },
+      "2_赫顿玛尔": {
+        "level_min": 3,
+        "gate_room": 5,
+        "sub_area": ["市政街", "中央广场", "旧城区", "后街"],
+        "dungeons": ["格兰之森", "格兰之森山麓", "月光酒馆", "诺斯玛尔"],
+        "npc_anchors": {
+          "市政街": ["阿尔伯特", "博肯", "歌兰蒂斯"],
+          "中央广场": ["火罐", "风振", "诺顿"]
+        },
+        "vendor_clusters": [
+          { "name": "后街", "content_bias": "PK装备（梵风衣/墨竹手镯/鳞岩护肩）", "anchor": "PVF回填" }
+        ],
+        "areas": {
+          "0": { "type": 0, "wmi": -1 }, "1": { "type": 0, "wmi": -1 },
+          "2": { "type": 0, "wmi": -1 }, "3": { "type": 0, "wmi": -1 },
+          "4": { "type": 4, "wmi": 8 }, "5": { "type": 1, "wmi": -1, "note": "gate 房间" },
+          "6": { "type": 4, "wmi": 2 }, "7": { "type": 4, "wmi": 14 },
+          "8": { "type": 0, "wmi": -1 }, "9": { "type": 4, "wmi": 7 }
+        }
+      },
+      "3_西海岸": {
+        "level_min": 13,
+        "gate_room": 2,
+        "sub_area": ["西海岸商贸区", "西海岸魔法师公会"],
+        "dungeons": ["天空之城", "天帷巨兽", "亡者峡谷"],
+        "npc_anchors": { "西海岸魔法师公会": ["莎兰"] },
+        "vendor_clusters": [
+          { "name": "莎兰旁边", "content_bias": "专家HP药剂/黄金圣餐/35级以上装备", "anchor": "PVF回填" },
+          { "name": "西海岸港口", "content_bias": "杂货/材料", "anchor": "PVF回填" }
+        ],
+        "areas": {
+          "0": { "type": 0, "wmi": -1 }, "1": { "type": 0, "wmi": -1 },
+          "2": { "type": 1, "wmi": -1, "note": "gate 房间" },
+          "3": { "type": 4, "wmi": 3 }, "4": { "type": 4, "wmi": 4 },
+          "5": { "type": 4, "wmi": 3 }, "6": { "type": 4, "wmi": 4 },
+          "7": { "type": 4, "wmi": 100 }, "8": { "type": 0, "wmi": -1 },
+          "9": { "type": 4, "wmi": 9 }, "10": { "type": 4, "wmi": 10 }
+        }
+      },
+      "4_暗黑城": {
+        "level_min": 37,
+        "gate_room": 1,
+        "areas": {
+          "0": { "type": 0, "wmi": -1 }, "1": { "type": 1, "wmi": -1, "note": "gate 房间" },
+          "2": { "type": 4, "wmi": 5 }, "3": { "type": 4, "wmi": 11 },
+          "4": { "type": 4, "wmi": 13 }, "5": { "type": 0, "wmi": -1 }
+        }
+      },
+      "5_斯顿雪域": {
+        "level_min": 42, "gate_room": 1,
+        "areas": {
+          "0": { "type": 0, "wmi": -1 }, "1": { "type": 1, "wmi": -1, "note": "gate 房间" },
+          "2": { "type": 4, "wmi": 6 }, "3": { "type": 4, "wmi": 6 }
+        }
+      },
+      "6_洛兰": {
+        "level_min": 55, "gate_room": 4,
+        "areas": {
+          "0": { "type": 0, "wmi": -1 }, "1": { "type": 0, "wmi": -1 },
+          "2": { "type": 4, "wmi": 12 }, "3": { "type": 4, "wmi": 12 },
+          "4": { "type": 1, "wmi": -1, "note": "gate 房间" }, "5": { "type": 0, "wmi": -1 }
+        }
+      }
+    },
+    "hard_rules": [
+      "假人绝不能落在 m_areaType==1 的赛丽亚房间：该区进人不广播，玩家永远看不到。",
+      "假人换区只能用 sub=38（Cast5，唯一有 RFC 2144 向量验证的算法）。",
+      "sub=37 走动不引起断线，可以放心高频发送；sub=17 喊话必断线（RC6 未验证）。"
+    ]
+  },
+
+  "shout_pools": {
+    "_source": [
+      "搜狐 60 版本怀旧文（原文可直用）：「3 万带僵尸，包过，死的滚」「求带第一脊椎，给灵魂晶石」",
+      "知乎 DNF 梗（搜索摘要）：「十万无限收执行巨剑」「五千一次带僵尸」「一万一次带第二脊椎」「三万一次带墓地」「十万一次带遗迹」「五十万包觉醒任务」",
+      "163「一开口就知道你是 DNF 老玩家」（搜索摘要）：「45W 带僵尸」「无限收一切装备，卡片，蓝冰挑战书，一切材料，喇叭，小晶体，变异草莓」",
+      "ACT12 假人版：循环喊话 + 喇叭对骂"
+    ],
+    "team_lingering": [
+      "3万带僵尸，包过，死的滚",
+      "求带第一脊椎，给灵魂晶石",
+      "五千一次带僵尸",
+      "一万一次带第二脊椎",
+      "三万一次带墓地",
+      "十万一次带遗迹",
+      "45W带僵尸，效率，速来",
+      "五十万包觉醒任务"
+    ],
+    "trade_buy": [
+      "十万无限收执行巨剑",
+      "无限收一切装备，卡片，蓝冰挑战书，一切材料，喇叭，小晶体，变异草莓",
+      "高价收灵魂晶石，量大从优",
+      "收无色大晶体，价格好谈"
+    ],
+    "trade_sell": [
+      "出高强武器，价格私聊",
+      "清仓处理装备，先到先得",
+      "出材料一套，打包优惠",
+      "深渊票出售，量多便宜"
+    ],
+    "flame": {
+      "_comment": "低权重，短句快节奏，语气控制在「当年氛围」内，不可过度。",
+      "weight": 5,
+      "lines": ["就这？", "别抢了", "你行你上", "排队行不行", "手速太慢了吧"]
+    },
+    "horn": {
+      "_comment": "服务器喇叭。需 sub=17 走 RC6 —— 目前 RC6 未验证，一律断线，故暂不启用。",
+      "enabled": false,
+      "lines": ["收全区材料，价格好说", "带人包过，先到先得"]
+    }
+  },
+
+  "classic_looks": {
+    "_source": [
+      "ZOL「经典时装搭配回忆」：狂战士+红翅膀+铁脚链+罐子头是 60/70 版本流行风尚；罐子头是系统赠送经典水罐头，红翅膀来自商城，脚链因移速需求",
+      "163「经典怀旧节日时装盘点」：「神枪手的鸟人套……罐子头红翅膀这套散搭系列」",
+      "ZOL 同文：女格斗「短裤、凉鞋、兔耳装」——某国服 PK 选手在韩服比赛穿红，风格简约大方"
+    ],
+    "design_note": "罐子头+红翅膀+铁脚链是**散搭**，必须作为三件独立部件随机组合，不能当成成套天空绑定。",
+    "combos": [
+      { "job": "鬼剑士", "weight": 30, "parts": ["罐子头", "红翅膀", "铁脚链"], "style": "散搭" },
+      { "job": "神枪手", "weight": 25, "parts": ["鸟人套"], "style": "整套" },
+      { "job": "女格斗", "weight": 12, "parts": ["短裤", "凉鞋", "兔耳装"], "style": "散搭" }
+    ],
+    "variation_rule": "每个部位独立按概率决定「有/无」；全套、散装、不穿装扮三种都要出现，不许只出一种。"
+  },
+
+  "name_style": {
+    "_source": [
+      "163「盘点 DNF 中的非主流杀马特 ID」：带火星文或繁体字的 ID 更显雍容华贵",
+      "搜狗问问：常见符号 —— 丨 丶 丿 灬；格式如「飛灬瞄准」「菰箪、斑马线」「單、人行道」"
+    ],
+    "symbol_set": ["丶", "丿", "灬", "丨", "、"],
+    "allowed_patterns": [
+      { "name": "繁中 + 简单符号", "weight": 40, "era": "2008-2010 主流" },
+      { "name": "纯中文", "weight": 30, "era": "早期主流" },
+      { "name": "火星文/异体字 + 符号", "weight": 15, "era": "2013 前后高峰" },
+      { "name": "英文 + 数字", "weight": 15, "era": "通用" }
+    ],
+    "format_examples": ["飛灬瞄准", "菰箪、斑马线", "單、人行道", "丿夜色丨微凉"],
+    "era_note": "按年代分权重：60 版本早期（2008-2010）以繁体/简单符号为主，火星文作为低频变体。"
+  },
+
+  "appearance_rules": {
+    "equipment": {
+      "level_range": "[角色等级-10, 角色等级]",
+      "rarity_by_level": { ">=60": [2, 4], ">=40": [1, 3], ">=20": [0, 2], "else": [0, 1] },
+      "client_safe_code": "code <= 999999 且名称不含 [活动]/(旧)，否则客户端解析不到会导致整份装备不渲染",
+      "job_weapon_subtype_ok": {
+        "0_鬼剑士": [0, 1, 2, 3], "9_鬼剑士AT": [0, 1, 2, 3],
+        "1_格斗家": [1, 3], "7_格斗家AT": [1, 3],
+        "2_神枪手": [0, 1, 2], "5_神枪手AT": [0, 1, 2],
+        "3_魔法师": [2, 3], "8_魔法师AT": [2, 3], "10_魔法师AT2": [2, 3],
+        "4_圣职者": [0, 1], "6_盗贼": [0, 1]
+      },
+      "weapon_note": "SubType 语义按 job 分组统计得出。转职专属武器必须排除：光剑→剑魂，爪→街霸，东方棍→气功师，手炮→枪炮师，手弩→弹药专家，矛/长棍→战斗法师，图腾/战斧→驱魔师。"
+    },
+    "subclass": {
+      "field": "charac_info.grow_type",
+      "decode": "subclass = grow_type & 0x0F（0=未转职，1..4=转职序号）；grow_type >= 16 表示已觉醒",
+      "table": {
+        "0_鬼剑士": ["剑魂", "鬼泣", "狂战士", "阿修罗"],
+        "1_格斗家": ["气功师", "散打", "街霸", "柔道家"],
+        "2_神枪手": ["漫游枪手", "枪炮师", "机械师", "弹药专家"],
+        "3_魔法师": ["元素师", "召唤师", "战斗法师", "魔道学者"],
+        "4_圣职者": ["圣骑士", "蓝拳圣使", "驱魔师", "复仇者"],
+        "6_暗夜使者": ["刺客", "死灵术士", "忍者", "影武者"]
+      },
+      "source": "服务器自身 jobGrow 表（pvf_dict.json）+ 真人角色 grow_type 实测"
+    },
+    "avatar": {
+      "item_types": { "20": "头饰", "21": "发型", "22": "脸部", "23": "上衣", "24": "下装", "25": "鞋", "26": "肩", "27": "腰带", "28": "皮肤", "29": "光环" },
+      "storage": "不在 equipslot；是 inventory blob（249 槽 × 61 字节）里的道具记录 + 装扮槽",
+      "job_restriction": "装扮分职业/性别，鬼剑士不能穿魔法师装扮，女枪不能穿格斗装扮",
+      "variation": "可整套、可散装、可完全没有"
+    },
+    "creature": {
+      "rate_percent": 40,
+      "storage": "inventory.creature（外观/随身，6222=102×61）+ inventory.creature_flag + taiwan_cain_2nd.creature_items（宠物列表）",
+      "note": "只复制 creature blob 会导致「人身上跟着宠物但宠物栏是空的」，必须同时复制 creature_items 记录。"
+    }
+  },
+
+  "verified_protocol_facts": {
+    "_comment": "均已在本服 df_game_r 上实测，改动前务必先读这些约束。",
+    "spawn_room_problem": "服务端 reach_game_world() 用 get_gate_area() 落点 = 第一个 m_areaType==1 的区域 = 赛丽亚房间；Area::insert_user 对 type==1 只 Send 给本人不广播 → 假人永远不可见。必须发 sub=38 换到街道。",
+    "sub_38_set_area": "可用。载荷 11 字节：vill(s8), area(s8), x(u16le), y(u16le), z(s8), prevVill(u16le), prevArea(u16le)。算法 Cast5(38%14=10)，已用 RFC 2144 向量验证。",
+    "sub_37_set_pos": "可用，不引起断线。载荷 7 字节：x(u16le), y(u16le), z(s8), dir(u16le)。算法 Khazad(37%14=9)。少发 dir 会让服务端 LineFunc 失败并断开。",
+    "sub_17_chat": "禁用。算法 RC6(17%14=3)，未通过任何官方测试向量，服务端解不开密文直接断线（实测 19 次喊话 = 19 次断线，1:1）。",
+    "check_state_semantics": "IPacketDispatcher 的模板参数 (ch_state)0 表示「state <= -1 才报错」，即不设限；不是「要求 state==0」。",
+    "equipslot_format": "732 = 12 槽 × 61 字节。C# EquipslotDataHex() 的布局不完整：真人记录在偏移 21-22、25-29 有非零值，C# 全部填 0。可能需要补齐。",
+    "inventory_blob": "15189 = 249 槽 × 61 字节，只放背包道具（真人那 6 条全是消耗品），装备只在 equipslot。",
+    "equipment_render_requirement": "实测：把真人(鬼泣70级)的 equipslot 原样复制给同为「鬼泣 70 级」的假人，游戏内正常显示（HP/力量/物防/暴击等属性均正确）。等级或职业不匹配则不显示。"
+  },
+
+  "open_items": [
+    "装扮 Avatar：需要逆出 inventory blob 里装扮槽的写入方式，或找到服务端给道具的接口。",
+    "摆摊 VENDOR：sub=88 CreatePrivateStore，需确认载荷与 state 要求。",
+    "副职业摊 DECOMPOSE：charac_info.expert_job 可设（分解师/附魔师），配合摆摊包。",
+    "喊话 SHOUT：需先补 RC6 的解密实现，用服务端下发的 S2C sub%14==3 帧反向验证算法正确性。",
+    "装备偏移 21-22 / 25-29：需判断是否必须，可从真人记录采样分布后回填。",
+    "PVF 坐标提取：从 Script.pvf 的 town 相关文件导出 NPC 锚点与摆摊簇的真实 XY。"
+  ]
+}

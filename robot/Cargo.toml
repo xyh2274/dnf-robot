@@ -1,0 +1,67 @@
+[package]
+name = "dnf-robot"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "DNF 假人服务 Rust 重写版（RobotOnLineServer1.exe 替代品）"
+license = "unlicensed"
+
+# 单进程、无 GC、无运行时依赖；原生支持 1000+ 假人并发
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[profile.dev]
+opt-level = 1
+
+[dependencies]
+# HTTP 管理面（3100）：替代 RobotOnLineServer1.exe 的 Poco HTTP 栈
+tiny_http = { version = "0.12", default-features = false }
+# JSON：替代 Newtonsoft.Json（msgBody 是 JSON 字符串套 JSON）
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# TCP 指令面（3101）：替代 libuv
+# 客户端协议栈：异步 IO，单线程事件循环可承载 1000+ 连接
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros", "signal"] }
+# 日志
+log = "0.4"
+env_logger = "0.11"
+# RSA：token 生成（PKCS#1 v1.5 私钥运算，无填充）+ 与 openssl 产出的 pem 兼容
+rsa = { version = "0.9", features = ["sha2"] }
+# rsa 内部的大整数实现（CRT 运算要处理有符号的 qinv）
+# 注意：包名是 num-bigint-dig，但 rsa 内部把它重命名为 num_bigint
+num-bigint-dig = "0.8"
+# base64 / hex
+base64 = "0.22"
+hex = "0.4"
+# 时间
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+# 命令行参数
+#[dependencies.clap]
+#version = "4"
+#features = ["derive"]
+# MySQL 客户端（假人角色导入）
+# 说明：MySQL 5.0.95 太老，用纯 Rust 协议实现而非 C 绑定
+mysql = { version = "25", default-features = false, features = ["minimal"] }
+# 随机
+rand = "0.8"
+# 内部可变性/共享状态
+parking_lot = "0.12"
+# 绑定源地址后连接（跳过 proxyserver 的关键：bind <ROBOT_BIND_IP>）
+socket2 = { version = "0.5", features = ["all"] }
+# AES-128（会话帧加密。已逆向确认用 aes-128-ecb，见 Obsidian 09-lls加密逆向 §3.4）
+aes = "0.8"
+# BlowFish / TwoFish：lls 多算法链路（`sub % 14` 选算法）
+#   sub=2 SetIP        → 2 BlowFish（key 56B, block 8）
+#   sub=4 SelectCharac → 4 TwoFish （key 32B, block 16）
+# 见 Obsidian 09-lls加密逆向 §29；密钥切片见 KEY_SLICES
+blowfish = "0.9"
+twofish = "0.7"
+# Blowfish 的字节序参数（LibTomCrypt 实现用大端 LOAD32H）
+byteorder = "1"
+# 文本解析：useronline-10011.cfg / ini
+anyhow = "1"
+thiserror = "2"

@@ -1,0 +1,4415 @@
+{
+ "towns": {
+  "1": {
+   "name": "艾尔文防线",
+   "twn": "town/elvengard.twn",
+   "areas": [
+    {
+     "a": 0,
+     "map": "Elvengard/Elvengard.map",
+     "rect": [
+      372,
+      242,
+      438,
+      268
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v1_0",
+     "vill": 1,
+     "name": "艾尔文防线·主街",
+     "box": {
+      "x0": 10,
+      "y0": 157,
+      "x1": 1558,
+      "y1": 355
+     },
+     "npcs": [
+      {
+       "id": 8,
+       "name": "土罐",
+       "x": 1335,
+       "y": 173,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "百度百科艾尔文防线 NPC + 用户实测（街道上 1335 是土罐，林纳斯在出门左侧）"
+      },
+      {
+       "id": 1,
+       "name": "铁匠·林纳斯",
+       "x": 445,
+       "y": 186,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "百度百科艾尔文防线 NPC + 用户实测（街道上 1335 是土罐，林纳斯在出门左侧）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 19,
+      "store": 5,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 1,
+     "map": "Elvengard/Gate.map",
+     "rect": [
+      399,
+      230,
+      412,
+      239
+     ],
+     "type": "gate",
+     "extra": "474 234",
+     "key": "v1_1",
+     "vill": 1,
+     "name": "艾尔文防线·赛丽亚房间",
+     "box": {
+      "x0": 329,
+      "y0": 165,
+      "x1": 616,
+      "y1": 335
+     },
+     "npcs": [
+      {
+       "id": 2,
+       "name": "赛丽亚·克鲁敏",
+       "x": 477,
+       "y": 160,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 32,
+       "name": "邮箱",
+       "x": 691,
+       "y": 163,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 22,
+       "name": "角色仓库",
+       "x": 269,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+       "conf_cn": "已证实"
+      }
+     ],
+     "type_cn": "赛丽亚房间",
+     "color": "#ff9f43",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 2,
+     "map": "Elvengard/D_Elvengard.map",
+     "rect": [
+      444,
+      242,
+      473,
+      267
+     ],
+     "type": "dungeon gate",
+     "extra": "1",
+     "key": "v1_2",
+     "vill": 1,
+     "name": "艾尔文·副本门（格兰之森）",
+     "box": {
+      "x0": 7,
+      "y0": 192,
+      "x1": 878,
+      "y1": 320
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 3
+     },
+     "exists": true
+    }
+   ],
+   "has_minimap": true
+  },
+  "2": {
+   "name": "赫顿玛尔",
+   "twn": "town/hendonmyre.twn",
+   "areas": [
+    {
+     "a": 0,
+     "map": "HendonMyre/Hendon.map",
+     "rect": [
+      175,
+      201,
+      325,
+      230
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v2_0",
+     "vill": 2,
+     "name": "赫顿玛尔·中央广场",
+     "box": {
+      "x0": 9,
+      "y0": 167,
+      "x1": 3564,
+      "y1": 474
+     },
+     "npcs": [
+      {
+       "id": 20,
+       "name": "火罐",
+       "x": 230,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+      },
+      {
+       "id": 6,
+       "name": "风振",
+       "x": 524,
+       "y": 190,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+      },
+      {
+       "id": 17,
+       "name": "凯丽·德莱迪",
+       "x": 2007,
+       "y": 210,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+      },
+      {
+       "id": 13,
+       "name": "诺顿",
+       "x": 838,
+       "y": 209,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+      },
+      {
+       "id": 204,
+       "name": "索西雅",
+       "x": 2640,
+       "y": 165,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 59,
+      "store": 14,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 1,
+     "map": "HendonMyre/Hendon_City.map",
+     "rect": [
+      209,
+      245,
+      363,
+      270
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v2_1",
+     "vill": 2,
+     "name": "赫顿玛尔·市政街",
+     "box": {
+      "x0": 13,
+      "y0": 171,
+      "x1": 3787,
+      "y1": 331
+     },
+     "npcs": [
+      {
+       "id": 15,
+       "name": "维尔·克鲁",
+       "x": 2917,
+       "y": 188,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+      },
+      {
+       "id": 45,
+       "name": "博肯",
+       "x": 1347,
+       "y": 201,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+      },
+      {
+       "id": 27,
+       "name": "格林·林德",
+       "x": 3294,
+       "y": 210,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+      },
+      {
+       "id": 18,
+       "name": "歌兰蒂斯·格拉西亚",
+       "x": 2275,
+       "y": 215,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 36,
+      "store": 10,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 2,
+     "map": "HendonMyre/Hendon_Auction.map",
+     "rect": [
+      218,
+      155,
+      295,
+      183
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v2_2",
+     "vill": 2,
+     "name": "赫顿玛尔·旧城区（拍卖行）",
+     "box": {
+      "x0": 12,
+      "y0": 166,
+      "x1": 2336,
+      "y1": 366
+     },
+     "npcs": [
+      {
+       "id": 80,
+       "name": "卡妮娜",
+       "x": 559,
+       "y": 192,
+       "dir": "right",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "旧城区权威 4 个 + 拍卖行管理员"
+      },
+      {
+       "id": 36,
+       "name": "奥兰",
+       "x": 249,
+       "y": 198,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "旧城区权威 4 个 + 拍卖行管理员"
+      },
+      {
+       "id": 3,
+       "name": "辛达",
+       "x": 863,
+       "y": 203,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "旧城区权威 4 个 + 拍卖行管理员"
+      },
+      {
+       "id": 7,
+       "name": "拍卖行管理员",
+       "x": 1944,
+       "y": 208,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "旧城区权威 4 个 + 拍卖行管理员"
+      },
+      {
+       "id": 4,
+       "name": "G.S.D",
+       "x": 1646,
+       "y": 209,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "旧城区权威 4 个 + 拍卖行管理员"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 20,
+      "store": 5,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 3,
+     "map": "HendonMyre/Hendon_Ura.map",
+     "rect": [
+      255,
+      101,
+      292,
+      123
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v2_3",
+     "vill": 2,
+     "name": "赫顿玛尔·后街",
+     "box": {
+      "x0": 7,
+      "y0": 211,
+      "x1": 963,
+      "y1": 359
+     },
+     "npcs": [
+      {
+       "id": 64,
+       "name": "夏洛克",
+       "x": 340,
+       "y": 191,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "后街权威 2 个 = 本图 2 个 NPC（Ura=裏=后街）"
+      },
+      {
+       "id": 9,
+       "name": "米内特",
+       "x": 619,
+       "y": 193,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "后街权威 2 个 = 本图 2 个 NPC（Ura=裏=后街）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 10,
+      "store": 3,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 4,
+     "map": "HendonMyre/Hendon_Pub.map",
+     "rect": [
+      320,
+      167,
+      358,
+      187
+     ],
+     "type": "dungeon gate",
+     "extra": "8",
+     "key": "v2_4",
+     "vill": 2,
+     "name": "赫顿玛尔·月光酒馆（副本门）",
+     "box": {
+      "x0": 81,
+      "y0": 172,
+      "x1": 1264,
+      "y1": 323
+     },
+     "npcs": [
+      {
+       "id": 5,
+       "name": "（副本门NPC·待核对）",
+       "x": 1001,
+       "y": 156,
+       "dir": "right",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+      }
+     ],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 5,
+     "map": "HendonMyre/Gate_Hendon.map",
+     "rect": [
+      258,
+      149,
+      271,
+      157
+     ],
+     "type": "gate",
+     "extra": "474 234",
+     "key": "v2_5",
+     "vill": 2,
+     "name": "赫顿玛尔·赛丽亚房间",
+     "box": {
+      "x0": 329,
+      "y0": 165,
+      "x1": 616,
+      "y1": 335
+     },
+     "npcs": [
+      {
+       "id": 2,
+       "name": "赛丽亚·克鲁敏",
+       "x": 477,
+       "y": 160,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 32,
+       "name": "邮箱",
+       "x": 691,
+       "y": 163,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 22,
+       "name": "角色仓库",
+       "x": 269,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+       "conf_cn": "已证实"
+      }
+     ],
+     "type_cn": "赛丽亚房间",
+     "color": "#ff9f43",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 6,
+     "map": "HendonMyre/D_Hendon.map",
+     "rect": [
+      136,
+      201,
+      166,
+      229
+     ],
+     "type": "dungeon gate",
+     "extra": "2",
+     "key": "v2_6",
+     "vill": 2,
+     "name": "赫顿玛尔·副本门（格兰之森）",
+     "box": {
+      "x0": 6,
+      "y0": 144,
+      "x1": 886,
+      "y1": 322
+     },
+     "npcs": [
+      {
+       "id": 123,
+       "name": "（副本门NPC·待核对）",
+       "x": 333,
+       "y": 123,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+      }
+     ],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 7,
+     "map": "HendonMyre/D_Hendon2.map",
+     "rect": [
+      170,
+      242,
+      200,
+      270
+     ],
+     "type": "dungeon gate",
+     "extra": "14",
+     "key": "v2_7",
+     "vill": 2,
+     "name": "赫顿玛尔·副本门（格兰之森山麓）",
+     "box": {
+      "x0": 6,
+      "y0": 144,
+      "x1": 886,
+      "y1": 322
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 8,
+     "map": "HendonMyre/Hendon2Storm.map",
+     "rect": [
+      176,
+      154,
+      213,
+      182
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v2_8",
+     "vill": 2,
+     "name": "赫顿玛尔·通往斯顿雪域",
+     "box": {
+      "x0": 17,
+      "y0": 217,
+      "x1": 876,
+      "y1": 341
+     },
+     "npcs": [],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 2,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 9,
+     "map": "HendonMyre/Hendon2North.map",
+     "rect": [
+      205,
+      76,
+      243,
+      98
+     ],
+     "type": "dungeon gate",
+     "extra": "7",
+     "key": "v2_9",
+     "vill": 2,
+     "name": "赫顿玛尔·通往北方",
+     "box": {
+      "x0": 23,
+      "y0": 210,
+      "x1": 876,
+      "y1": 349
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    }
+   ],
+   "has_minimap": true
+  },
+  "3": {
+   "name": "西海岸",
+   "twn": "town/westcoast.twn",
+   "areas": [
+    {
+     "a": 0,
+     "map": "HendonMyre/WestCoast.map",
+     "rect": [
+      347,
+      190,
+      506,
+      214
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v3_0",
+     "vill": 3,
+     "name": "西海岸·主街",
+     "box": {
+      "x0": 8,
+      "y0": 171,
+      "x1": 2900,
+      "y1": 486
+     },
+     "npcs": [
+      {
+       "id": 21,
+       "name": "爱丽丝",
+       "x": 2492,
+       "y": 182,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "西海岸主街 5 个（wiki 清单）"
+      },
+      {
+       "id": 11,
+       "name": "罗莉安",
+       "x": 1876,
+       "y": 200,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "西海岸主街 5 个（wiki 清单）"
+      },
+      {
+       "id": 10,
+       "name": "赛丽亚",
+       "x": 1206,
+       "y": 206,
+       "dir": "right",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "西海岸主街 5 个（wiki 清单）"
+      },
+      {
+       "id": 29,
+       "name": "木罐",
+       "x": 2195,
+       "y": 208,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "西海岸主街 5 个（wiki 清单）"
+      },
+      {
+       "id": 30,
+       "name": "奥菲利亚",
+       "x": 2308,
+       "y": 211,
+       "dir": "right",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "西海岸主街 5 个（wiki 清单）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 51,
+      "store": 12,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 1,
+     "map": "HendonMyre/WestCoast_Magic.map",
+     "rect": [
+      364,
+      141,
+      416,
+      163
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v3_1",
+     "vill": 3,
+     "name": "西海岸·魔法师公会街",
+     "box": {
+      "x0": 25,
+      "y0": 168,
+      "x1": 1776,
+      "y1": 361
+     },
+     "npcs": [
+      {
+       "id": 38,
+       "name": "卡坤",
+       "x": 1527,
+       "y": 190,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "魔法师公会街：莎兰（会长）、罗杰（生产商）、卡坤（暗精灵）"
+      },
+      {
+       "id": 12,
+       "name": "莎兰",
+       "x": 630,
+       "y": 209,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "魔法师公会街：莎兰（会长）、罗杰（生产商）、卡坤（暗精灵）"
+      },
+      {
+       "id": 28,
+       "name": "罗杰",
+       "x": 1059,
+       "y": 210,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "conf_cn": "已证实",
+       "basis": "魔法师公会街：莎兰（会长）、罗杰（生产商）、卡坤（暗精灵）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 17,
+      "store": 4,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 2,
+     "map": "HendonMyre/Gate_West.map",
+     "rect": [
+      376,
+      179,
+      389,
+      188
+     ],
+     "type": "gate",
+     "extra": "474 234",
+     "key": "v3_2",
+     "vill": 3,
+     "name": "西海岸·赛丽亚房间",
+     "box": {
+      "x0": 329,
+      "y0": 165,
+      "x1": 616,
+      "y1": 335
+     },
+     "npcs": [
+      {
+       "id": 2,
+       "name": "赛丽亚·克鲁敏",
+       "x": 477,
+       "y": 160,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 32,
+       "name": "邮箱",
+       "x": 691,
+       "y": 163,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 22,
+       "name": "角色仓库",
+       "x": 269,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+       "conf_cn": "已证实"
+      }
+     ],
+     "type_cn": "赛丽亚房间",
+     "color": "#ff9f43",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 3,
+     "map": "HendonMyre/D_WestCoast.map",
+     "rect": [
+      511,
+      190,
+      542,
+      214
+     ],
+     "type": "dungeon gate",
+     "extra": "3",
+     "key": "v3_3",
+     "vill": 3,
+     "name": "西海岸·副本门（格兰之森）",
+     "box": {
+      "x0": 9,
+      "y0": 114,
+      "x1": 889,
+      "y1": 302
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 4,
+     "map": "HendonMyre/Sky_WestCoast.map",
+     "rect": [
+      425,
+      144,
+      459,
+      164
+     ],
+     "type": "dungeon gate",
+     "extra": "4",
+     "key": "v3_4",
+     "vill": 3,
+     "name": "西海岸·天空之城入口",
+     "box": {
+      "x0": 12,
+      "y0": 234,
+      "x1": 878,
+      "y1": 336
+     },
+     "npcs": [
+      {
+       "id": 19,
+       "name": "（副本门NPC·待核对）",
+       "x": 82,
+       "y": 222,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+      }
+     ],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 5,
+     "map": "HendonMyre/D_WestCoast2.map",
+     "rect": [
+      496,
+      218,
+      527,
+      242
+     ],
+     "type": "dungeon gate",
+     "extra": "3",
+     "key": "v3_5",
+     "vill": 3,
+     "name": "西海岸·副本门2",
+     "box": {
+      "x0": 9,
+      "y0": 114,
+      "x1": 889,
+      "y1": 302
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 6,
+     "map": "HendonMyre/Sky_WestCoast2.map",
+     "rect": [
+      408,
+      113,
+      443,
+      134
+     ],
+     "type": "dungeon gate",
+     "extra": "4",
+     "key": "v3_6",
+     "vill": 3,
+     "name": "西海岸·天空之城2",
+     "box": {
+      "x0": 11,
+      "y0": 239,
+      "x1": 878,
+      "y1": 351
+     },
+     "npcs": [
+      {
+       "id": 60,
+       "name": "（副本门NPC·待核对）",
+       "x": 246,
+       "y": 236,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+      }
+     ],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 7,
+     "map": "HendonMyre/West2Death.map",
+     "rect": [
+      364,
+      141,
+      416,
+      163
+     ],
+     "type": "dungeon gate",
+     "extra": "100",
+     "key": "v3_7",
+     "vill": 3,
+     "name": "西海岸·通往死亡峡谷",
+     "box": {
+      "x0": 20,
+      "y0": 232,
+      "x1": 886,
+      "y1": 354
+     },
+     "npcs": [
+      {
+       "id": 72,
+       "name": "（副本门NPC·待核对）",
+       "x": 524,
+       "y": 194,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+      }
+     ],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 8,
+     "map": "HendonMyre/West_Ura.map",
+     "rect": null,
+     "type": "normal",
+     "extra": null,
+     "key": "v3_8",
+     "vill": 3,
+     "name": "西海岸·韦斯特街",
+     "box": {
+      "x0": 18,
+      "y0": 209,
+      "x1": 879,
+      "y1": 358
+     },
+     "npcs": [],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 10,
+      "store": 3,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 9,
+     "map": "HendonMyre/West2Fallen.map",
+     "rect": null,
+     "type": "dungeon gate",
+     "extra": "9",
+     "key": "v3_9",
+     "vill": 3,
+     "name": "西海岸·堕落之都入口",
+     "box": {
+      "x0": 10,
+      "y0": 211,
+      "x1": 874,
+      "y1": 345
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 10,
+     "map": "HendonMyre/West2Stranger.map",
+     "rect": null,
+     "type": "dungeon gate",
+     "extra": "10",
+     "key": "v3_10",
+     "vill": 3,
+     "name": "西海岸·陌路者要塞入口",
+     "box": {
+      "x0": 19,
+      "y0": 207,
+      "x1": 872,
+      "y1": 346
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    }
+   ],
+   "has_minimap": true
+  },
+  "4": {
+   "name": "阿法利亚临时营地",
+   "twn": "town/alfhlyra.twn",
+   "areas": [
+    {
+     "a": 0,
+     "map": "Alfhlyra/Alfhlyra.map",
+     "rect": [
+      350,
+      307,
+      502,
+      335
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v4_0",
+     "vill": 4,
+     "name": "阿法利亚·主街",
+     "box": {
+      "x0": 16,
+      "y0": 129,
+      "x1": 2439,
+      "y1": 469
+     },
+     "npcs": [
+      {
+       "id": 44,
+       "name": "骑士洛巴赫",
+       "x": 2138,
+       "y": 128,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+      },
+      {
+       "id": 26,
+       "name": "克伦特",
+       "x": 1971,
+       "y": 152,
+       "dir": "right",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+      },
+      {
+       "id": 23,
+       "name": "加尔",
+       "x": 321,
+       "y": 179,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+      },
+      {
+       "id": 24,
+       "name": "阿尔伯特·伯恩斯坦",
+       "x": 1582,
+       "y": 180,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+      },
+      {
+       "id": 25,
+       "name": "布莱斯",
+       "x": 1117,
+       "y": 182,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 49,
+      "store": 12,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 1,
+     "map": "Alfhlyra/Gate_Alfh.map",
+     "rect": [
+      376,
+      299,
+      391,
+      305
+     ],
+     "type": "gate",
+     "extra": "474 234",
+     "key": "v4_1",
+     "vill": 4,
+     "name": "阿法利亚·赛丽亚房间",
+     "box": {
+      "x0": 329,
+      "y0": 165,
+      "x1": 616,
+      "y1": 335
+     },
+     "npcs": [
+      {
+       "id": 2,
+       "name": "赛丽亚·克鲁敏",
+       "x": 477,
+       "y": 160,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 32,
+       "name": "邮箱",
+       "x": 691,
+       "y": 163,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 22,
+       "name": "角色仓库",
+       "x": 269,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+       "conf_cn": "已证实"
+      }
+     ],
+     "type_cn": "赛丽亚房间",
+     "color": "#ff9f43",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 2,
+     "map": "Alfhlyra/D_Alfhlyra.map",
+     "rect": [
+      508,
+      310,
+      551,
+      333
+     ],
+     "type": "dungeon gate",
+     "extra": "5",
+     "key": "v4_2",
+     "vill": 4,
+     "name": "阿法利亚·副本门",
+     "box": {
+      "x0": 17,
+      "y0": 173,
+      "x1": 1013,
+      "y1": 323
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 3,
+     "map": "Alfhlyra/D_Alfhlyra2.map",
+     "rect": [
+      433,
+      350,
+      478,
+      378
+     ],
+     "type": "dungeon gate",
+     "extra": "11",
+     "key": "v4_3",
+     "vill": 4,
+     "name": "阿法利亚·副本门2",
+     "box": {
+      "x0": 17,
+      "y0": 141,
+      "x1": 1013,
+      "y1": 320
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 4,
+     "map": "Alfhlyra/D_Alfhlyra3.map",
+     "rect": [
+      433,
+      350,
+      478,
+      378
+     ],
+     "type": "dungeon gate",
+     "extra": "13",
+     "key": "v4_4",
+     "vill": 4,
+     "name": "阿法利亚·副本门3",
+     "box": {
+      "x0": 193,
+      "y0": 143,
+      "x1": 1076,
+      "y1": 321
+     },
+     "npcs": [
+      {
+       "id": 62,
+       "name": "（副本门NPC·待核对）",
+       "x": 574,
+       "y": 153,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+      }
+     ],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 5,
+     "map": "Elvengard/Elven2Alfh.map",
+     "rect": [
+      301,
+      309,
+      331,
+      332
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v4_5",
+     "vill": 4,
+     "name": "阿法利亚·通往艾尔文",
+     "box": {
+      "x0": 106,
+      "y0": 161,
+      "x1": 885,
+      "y1": 321
+     },
+     "npcs": [],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 2,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    }
+   ],
+   "has_minimap": true
+  },
+  "5": {
+   "name": "斯顿雪域",
+   "twn": "town/stormpass.twn",
+   "areas": [
+    {
+     "a": 0,
+     "map": "StormPass/StormPass.map",
+     "rect": [
+      122,
+      106,
+      209,
+      145
+     ],
+     "type": "normal",
+     "extra": null,
+     "key": "v5_0",
+     "vill": 5,
+     "name": "斯顿雪域·主街",
+     "box": {
+      "x0": 40,
+      "y0": 354,
+      "x1": 2203,
+      "y1": 915
+     },
+     "npcs": [
+      {
+       "id": 41,
+       "name": "敏泰",
+       "x": 473,
+       "y": 385,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+      },
+      {
+       "id": 42,
+       "name": "奥尔卡",
+       "x": 761,
+       "y": 389,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+      },
+      {
+       "id": 39,
+       "name": "巴尔雷娜",
+       "x": 1569,
+       "y": 680,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+      },
+      {
+       "id": 40,
+       "name": "雷诺",
+       "x": 777,
+       "y": 798,
+       "dir": "left",
+       "override": false,
+       "conf": "likely",
+       "conf_cn": "较可信",
+       "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 21,
+      "store": 6,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 1,
+     "map": "StormPass/Gate_Storm.map",
+     "rect": [
+      162,
+      96,
+      177,
+      106
+     ],
+     "type": "gate",
+     "extra": "474 234",
+     "key": "v5_1",
+     "vill": 5,
+     "name": "斯顿雪域·赛丽亚房间",
+     "box": {
+      "x0": 329,
+      "y0": 165,
+      "x1": 616,
+      "y1": 335
+     },
+     "npcs": [
+      {
+       "id": 2,
+       "name": "赛丽亚·克鲁敏",
+       "x": 477,
+       "y": 160,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 32,
+       "name": "邮箱",
+       "x": 691,
+       "y": 163,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 22,
+       "name": "角色仓库",
+       "x": 269,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+       "conf_cn": "已证实"
+      }
+     ],
+     "type_cn": "赛丽亚房间",
+     "color": "#ff9f43",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 2,
+     "map": "StormPass/D_StormPass.map",
+     "rect": [
+      83,
+      98,
+      119,
+      122
+     ],
+     "type": "dungeon gate",
+     "extra": "6",
+     "key": "v5_2",
+     "vill": 5,
+     "name": "斯顿雪域·副本门",
+     "box": {
+      "x0": 22,
+      "y0": 353,
+      "x1": 862,
+      "y1": 583
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 3,
+     "map": "StormPass/D_StormPass2.map",
+     "rect": [
+      83,
+      128,
+      119,
+      152
+     ],
+     "type": "dungeon gate",
+     "extra": "6",
+     "key": "v5_3",
+     "vill": 5,
+     "name": "斯顿雪域·副本门2",
+     "box": {
+      "x0": 22,
+      "y0": 353,
+      "x1": 862,
+      "y1": 583
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    }
+   ],
+   "has_minimap": true
+  },
+  "6": {
+   "name": "根特",
+   "twn": "town/gent.twn",
+   "areas": [
+    {
+     "a": 0,
+     "map": "Gent/Gent_Market.map",
+     "rect": null,
+     "type": "normal",
+     "extra": null,
+     "key": "v6_0",
+     "vill": 6,
+     "name": "根特·市场街",
+     "box": {
+      "x0": 18,
+      "y0": 147,
+      "x1": 1550,
+      "y1": 334
+     },
+     "npcs": [
+      {
+       "id": 56,
+       "name": "甘特",
+       "x": 389,
+       "y": 182,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "根特市场街（待核对）"
+      },
+      {
+       "id": 57,
+       "name": "梅尔文·里克特",
+       "x": 1207,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "根特市场街（待核对）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 17,
+      "store": 5,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 1,
+     "map": "Gent/Gent_Workshop.map",
+     "rect": null,
+     "type": "normal",
+     "extra": null,
+     "key": "v6_1",
+     "vill": 6,
+     "name": "根特·工坊街",
+     "box": {
+      "x0": 17,
+      "y0": 158,
+      "x1": 1995,
+      "y1": 354
+     },
+     "npcs": [
+      {
+       "id": 58,
+       "name": "沙影贝利特",
+       "x": 1593,
+       "y": 190,
+       "dir": "right",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "根特工坊街（待核对）"
+      },
+      {
+       "id": 59,
+       "name": "泽丁·施奈德",
+       "x": 528,
+       "y": 202,
+       "dir": "right",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "根特工坊街（待核对）"
+      }
+     ],
+     "type_cn": "街道",
+     "color": "#4a9eff",
+     "counts": {
+      "stand": 21,
+      "store": 6,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 2,
+     "map": "Gent/Gent2Ant1.map",
+     "rect": null,
+     "type": "dungeon gate",
+     "extra": "12",
+     "key": "v6_2",
+     "vill": 6,
+     "name": "根特·副本门1",
+     "box": {
+      "x0": 10,
+      "y0": 139,
+      "x1": 995,
+      "y1": 270
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 3,
+     "map": "Gent/Gent2Ant2.map",
+     "rect": null,
+     "type": "dungeon gate",
+     "extra": "12",
+     "key": "v6_3",
+     "vill": 6,
+     "name": "根特·副本门2",
+     "box": {
+      "x0": 10,
+      "y0": 139,
+      "x1": 995,
+      "y1": 270
+     },
+     "npcs": [],
+     "type_cn": "副本门",
+     "color": "#e74c3c",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 2
+     },
+     "exists": true
+    },
+    {
+     "a": 4,
+     "map": "Gent/Gate_Gent.map",
+     "rect": null,
+     "type": "gate",
+     "extra": "474 234",
+     "key": "v6_4",
+     "vill": 6,
+     "name": "根特·赛丽亚房间",
+     "box": {
+      "x0": 329,
+      "y0": 165,
+      "x1": 616,
+      "y1": 335
+     },
+     "npcs": [
+      {
+       "id": 2,
+       "name": "赛丽亚·克鲁敏",
+       "x": 477,
+       "y": 160,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 32,
+       "name": "邮箱",
+       "x": 691,
+       "y": 163,
+       "dir": "right",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+       "conf_cn": "已证实"
+      },
+      {
+       "id": 22,
+       "name": "角色仓库",
+       "x": 269,
+       "y": 184,
+       "dir": "left",
+       "override": false,
+       "conf": "solid",
+       "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+       "conf_cn": "已证实"
+      }
+     ],
+     "type_cn": "赛丽亚房间",
+     "color": "#ff9f43",
+     "counts": {
+      "stand": 0,
+      "store": 0,
+      "decomp": 0
+     },
+     "exists": true
+    },
+    {
+     "a": 5,
+     "map": "Gent/Imperial_Palace.map",
+     "rect": null,
+     "type": "use private store",
+     "extra": "0 [normal]",
+     "key": "v6_5",
+     "vill": 6,
+     "name": "根特·皇宫",
+     "box": {
+      "x0": 8,
+      "y0": 233,
+      "x1": 891,
+      "y1": 351
+     },
+     "npcs": [
+      {
+       "id": 133,
+       "name": "皇女艾丽婕",
+       "x": 449,
+       "y": 99,
+       "dir": "right",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "根特皇宫（待核对）"
+      },
+      {
+       "id": 140,
+       "name": "马琳·基希卡",
+       "x": 583,
+       "y": 231,
+       "dir": "right",
+       "override": false,
+       "conf": "guess",
+       "conf_cn": "待核对",
+       "basis": "根特皇宫（待核对）"
+      }
+     ],
+     "type_cn": "街道（可摆摊）",
+     "color": "#2ecc71",
+     "counts": {
+      "stand": 2,
+      "store": 1,
+      "decomp": 0
+     },
+     "exists": true
+    }
+   ],
+   "has_minimap": false
+  }
+ },
+ "areas": [
+  {
+   "a": 0,
+   "map": "Elvengard/Elvengard.map",
+   "rect": [
+    372,
+    242,
+    438,
+    268
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v1_0",
+   "vill": 1,
+   "name": "艾尔文防线·主街",
+   "box": {
+    "x0": 10,
+    "y0": 157,
+    "x1": 1558,
+    "y1": 355
+   },
+   "npcs": [
+    {
+     "id": 8,
+     "name": "土罐",
+     "x": 1335,
+     "y": 173,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "百度百科艾尔文防线 NPC + 用户实测（街道上 1335 是土罐，林纳斯在出门左侧）"
+    },
+    {
+     "id": 1,
+     "name": "铁匠·林纳斯",
+     "x": 445,
+     "y": 186,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "百度百科艾尔文防线 NPC + 用户实测（街道上 1335 是土罐，林纳斯在出门左侧）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 19,
+    "store": 5,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 1,
+   "map": "Elvengard/Gate.map",
+   "rect": [
+    399,
+    230,
+    412,
+    239
+   ],
+   "type": "gate",
+   "extra": "474 234",
+   "key": "v1_1",
+   "vill": 1,
+   "name": "艾尔文防线·赛丽亚房间",
+   "box": {
+    "x0": 329,
+    "y0": 165,
+    "x1": 616,
+    "y1": 335
+   },
+   "npcs": [
+    {
+     "id": 2,
+     "name": "赛丽亚·克鲁敏",
+     "x": 477,
+     "y": 160,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 32,
+     "name": "邮箱",
+     "x": 691,
+     "y": 163,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 22,
+     "name": "角色仓库",
+     "x": 269,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+     "conf_cn": "已证实"
+    }
+   ],
+   "type_cn": "赛丽亚房间",
+   "color": "#ff9f43",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 2,
+   "map": "Elvengard/D_Elvengard.map",
+   "rect": [
+    444,
+    242,
+    473,
+    267
+   ],
+   "type": "dungeon gate",
+   "extra": "1",
+   "key": "v1_2",
+   "vill": 1,
+   "name": "艾尔文·副本门（格兰之森）",
+   "box": {
+    "x0": 7,
+    "y0": 192,
+    "x1": 878,
+    "y1": 320
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 3
+   },
+   "exists": true
+  },
+  {
+   "a": 0,
+   "map": "HendonMyre/Hendon.map",
+   "rect": [
+    175,
+    201,
+    325,
+    230
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v2_0",
+   "vill": 2,
+   "name": "赫顿玛尔·中央广场",
+   "box": {
+    "x0": 9,
+    "y0": 167,
+    "x1": 3564,
+    "y1": 474
+   },
+   "npcs": [
+    {
+     "id": 20,
+     "name": "火罐",
+     "x": 230,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+    },
+    {
+     "id": 6,
+     "name": "风振",
+     "x": 524,
+     "y": 190,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+    },
+    {
+     "id": 17,
+     "name": "凯丽·德莱迪",
+     "x": 2007,
+     "y": 210,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+    },
+    {
+     "id": 13,
+     "name": "诺顿",
+     "x": 838,
+     "y": 209,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+    },
+    {
+     "id": 204,
+     "name": "索西雅",
+     "x": 2640,
+     "y": 165,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "中央广场权威 7 个取 5；风振在广场左侧、凯丽在其右侧"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 59,
+    "store": 14,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 1,
+   "map": "HendonMyre/Hendon_City.map",
+   "rect": [
+    209,
+    245,
+    363,
+    270
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v2_1",
+   "vill": 2,
+   "name": "赫顿玛尔·市政街",
+   "box": {
+    "x0": 13,
+    "y0": 171,
+    "x1": 3787,
+    "y1": 331
+   },
+   "npcs": [
+    {
+     "id": 15,
+     "name": "维尔·克鲁",
+     "x": 2917,
+     "y": 188,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+    },
+    {
+     "id": 45,
+     "name": "博肯",
+     "x": 1347,
+     "y": 201,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+    },
+    {
+     "id": 27,
+     "name": "格林·林德",
+     "x": 3294,
+     "y": 210,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+    },
+    {
+     "id": 18,
+     "name": "歌兰蒂斯·格拉西亚",
+     "x": 2275,
+     "y": 215,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "市政街权威 4 个 = 本图 4 个 NPC"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 36,
+    "store": 10,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 2,
+   "map": "HendonMyre/Hendon_Auction.map",
+   "rect": [
+    218,
+    155,
+    295,
+    183
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v2_2",
+   "vill": 2,
+   "name": "赫顿玛尔·旧城区（拍卖行）",
+   "box": {
+    "x0": 12,
+    "y0": 166,
+    "x1": 2336,
+    "y1": 366
+   },
+   "npcs": [
+    {
+     "id": 80,
+     "name": "卡妮娜",
+     "x": 559,
+     "y": 192,
+     "dir": "right",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "旧城区权威 4 个 + 拍卖行管理员"
+    },
+    {
+     "id": 36,
+     "name": "奥兰",
+     "x": 249,
+     "y": 198,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "旧城区权威 4 个 + 拍卖行管理员"
+    },
+    {
+     "id": 3,
+     "name": "辛达",
+     "x": 863,
+     "y": 203,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "旧城区权威 4 个 + 拍卖行管理员"
+    },
+    {
+     "id": 7,
+     "name": "拍卖行管理员",
+     "x": 1944,
+     "y": 208,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "旧城区权威 4 个 + 拍卖行管理员"
+    },
+    {
+     "id": 4,
+     "name": "G.S.D",
+     "x": 1646,
+     "y": 209,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "旧城区权威 4 个 + 拍卖行管理员"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 20,
+    "store": 5,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 3,
+   "map": "HendonMyre/Hendon_Ura.map",
+   "rect": [
+    255,
+    101,
+    292,
+    123
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v2_3",
+   "vill": 2,
+   "name": "赫顿玛尔·后街",
+   "box": {
+    "x0": 7,
+    "y0": 211,
+    "x1": 963,
+    "y1": 359
+   },
+   "npcs": [
+    {
+     "id": 64,
+     "name": "夏洛克",
+     "x": 340,
+     "y": 191,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "后街权威 2 个 = 本图 2 个 NPC（Ura=裏=后街）"
+    },
+    {
+     "id": 9,
+     "name": "米内特",
+     "x": 619,
+     "y": 193,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "后街权威 2 个 = 本图 2 个 NPC（Ura=裏=后街）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 10,
+    "store": 3,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 4,
+   "map": "HendonMyre/Hendon_Pub.map",
+   "rect": [
+    320,
+    167,
+    358,
+    187
+   ],
+   "type": "dungeon gate",
+   "extra": "8",
+   "key": "v2_4",
+   "vill": 2,
+   "name": "赫顿玛尔·月光酒馆（副本门）",
+   "box": {
+    "x0": 81,
+    "y0": 172,
+    "x1": 1264,
+    "y1": 323
+   },
+   "npcs": [
+    {
+     "id": 5,
+     "name": "（副本门NPC·待核对）",
+     "x": 1001,
+     "y": 156,
+     "dir": "right",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+    }
+   ],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 5,
+   "map": "HendonMyre/Gate_Hendon.map",
+   "rect": [
+    258,
+    149,
+    271,
+    157
+   ],
+   "type": "gate",
+   "extra": "474 234",
+   "key": "v2_5",
+   "vill": 2,
+   "name": "赫顿玛尔·赛丽亚房间",
+   "box": {
+    "x0": 329,
+    "y0": 165,
+    "x1": 616,
+    "y1": 335
+   },
+   "npcs": [
+    {
+     "id": 2,
+     "name": "赛丽亚·克鲁敏",
+     "x": 477,
+     "y": 160,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 32,
+     "name": "邮箱",
+     "x": 691,
+     "y": 163,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 22,
+     "name": "角色仓库",
+     "x": 269,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+     "conf_cn": "已证实"
+    }
+   ],
+   "type_cn": "赛丽亚房间",
+   "color": "#ff9f43",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 6,
+   "map": "HendonMyre/D_Hendon.map",
+   "rect": [
+    136,
+    201,
+    166,
+    229
+   ],
+   "type": "dungeon gate",
+   "extra": "2",
+   "key": "v2_6",
+   "vill": 2,
+   "name": "赫顿玛尔·副本门（格兰之森）",
+   "box": {
+    "x0": 6,
+    "y0": 144,
+    "x1": 886,
+    "y1": 322
+   },
+   "npcs": [
+    {
+     "id": 123,
+     "name": "（副本门NPC·待核对）",
+     "x": 333,
+     "y": 123,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+    }
+   ],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 7,
+   "map": "HendonMyre/D_Hendon2.map",
+   "rect": [
+    170,
+    242,
+    200,
+    270
+   ],
+   "type": "dungeon gate",
+   "extra": "14",
+   "key": "v2_7",
+   "vill": 2,
+   "name": "赫顿玛尔·副本门（格兰之森山麓）",
+   "box": {
+    "x0": 6,
+    "y0": 144,
+    "x1": 886,
+    "y1": 322
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 8,
+   "map": "HendonMyre/Hendon2Storm.map",
+   "rect": [
+    176,
+    154,
+    213,
+    182
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v2_8",
+   "vill": 2,
+   "name": "赫顿玛尔·通往斯顿雪域",
+   "box": {
+    "x0": 17,
+    "y0": 217,
+    "x1": 876,
+    "y1": 341
+   },
+   "npcs": [],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 2,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 9,
+   "map": "HendonMyre/Hendon2North.map",
+   "rect": [
+    205,
+    76,
+    243,
+    98
+   ],
+   "type": "dungeon gate",
+   "extra": "7",
+   "key": "v2_9",
+   "vill": 2,
+   "name": "赫顿玛尔·通往北方",
+   "box": {
+    "x0": 23,
+    "y0": 210,
+    "x1": 876,
+    "y1": 349
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 0,
+   "map": "HendonMyre/WestCoast.map",
+   "rect": [
+    347,
+    190,
+    506,
+    214
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v3_0",
+   "vill": 3,
+   "name": "西海岸·主街",
+   "box": {
+    "x0": 8,
+    "y0": 171,
+    "x1": 2900,
+    "y1": 486
+   },
+   "npcs": [
+    {
+     "id": 21,
+     "name": "爱丽丝",
+     "x": 2492,
+     "y": 182,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "西海岸主街 5 个（wiki 清单）"
+    },
+    {
+     "id": 11,
+     "name": "罗莉安",
+     "x": 1876,
+     "y": 200,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "西海岸主街 5 个（wiki 清单）"
+    },
+    {
+     "id": 10,
+     "name": "赛丽亚",
+     "x": 1206,
+     "y": 206,
+     "dir": "right",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "西海岸主街 5 个（wiki 清单）"
+    },
+    {
+     "id": 29,
+     "name": "木罐",
+     "x": 2195,
+     "y": 208,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "西海岸主街 5 个（wiki 清单）"
+    },
+    {
+     "id": 30,
+     "name": "奥菲利亚",
+     "x": 2308,
+     "y": 211,
+     "dir": "right",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "西海岸主街 5 个（wiki 清单）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 51,
+    "store": 12,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 1,
+   "map": "HendonMyre/WestCoast_Magic.map",
+   "rect": [
+    364,
+    141,
+    416,
+    163
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v3_1",
+   "vill": 3,
+   "name": "西海岸·魔法师公会街",
+   "box": {
+    "x0": 25,
+    "y0": 168,
+    "x1": 1776,
+    "y1": 361
+   },
+   "npcs": [
+    {
+     "id": 38,
+     "name": "卡坤",
+     "x": 1527,
+     "y": 190,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "魔法师公会街：莎兰（会长）、罗杰（生产商）、卡坤（暗精灵）"
+    },
+    {
+     "id": 12,
+     "name": "莎兰",
+     "x": 630,
+     "y": 209,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "魔法师公会街：莎兰（会长）、罗杰（生产商）、卡坤（暗精灵）"
+    },
+    {
+     "id": 28,
+     "name": "罗杰",
+     "x": 1059,
+     "y": 210,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "conf_cn": "已证实",
+     "basis": "魔法师公会街：莎兰（会长）、罗杰（生产商）、卡坤（暗精灵）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 17,
+    "store": 4,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 2,
+   "map": "HendonMyre/Gate_West.map",
+   "rect": [
+    376,
+    179,
+    389,
+    188
+   ],
+   "type": "gate",
+   "extra": "474 234",
+   "key": "v3_2",
+   "vill": 3,
+   "name": "西海岸·赛丽亚房间",
+   "box": {
+    "x0": 329,
+    "y0": 165,
+    "x1": 616,
+    "y1": 335
+   },
+   "npcs": [
+    {
+     "id": 2,
+     "name": "赛丽亚·克鲁敏",
+     "x": 477,
+     "y": 160,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 32,
+     "name": "邮箱",
+     "x": 691,
+     "y": 163,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 22,
+     "name": "角色仓库",
+     "x": 269,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+     "conf_cn": "已证实"
+    }
+   ],
+   "type_cn": "赛丽亚房间",
+   "color": "#ff9f43",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 3,
+   "map": "HendonMyre/D_WestCoast.map",
+   "rect": [
+    511,
+    190,
+    542,
+    214
+   ],
+   "type": "dungeon gate",
+   "extra": "3",
+   "key": "v3_3",
+   "vill": 3,
+   "name": "西海岸·副本门（格兰之森）",
+   "box": {
+    "x0": 9,
+    "y0": 114,
+    "x1": 889,
+    "y1": 302
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 4,
+   "map": "HendonMyre/Sky_WestCoast.map",
+   "rect": [
+    425,
+    144,
+    459,
+    164
+   ],
+   "type": "dungeon gate",
+   "extra": "4",
+   "key": "v3_4",
+   "vill": 3,
+   "name": "西海岸·天空之城入口",
+   "box": {
+    "x0": 12,
+    "y0": 234,
+    "x1": 878,
+    "y1": 336
+   },
+   "npcs": [
+    {
+     "id": 19,
+     "name": "（副本门NPC·待核对）",
+     "x": 82,
+     "y": 222,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+    }
+   ],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 5,
+   "map": "HendonMyre/D_WestCoast2.map",
+   "rect": [
+    496,
+    218,
+    527,
+    242
+   ],
+   "type": "dungeon gate",
+   "extra": "3",
+   "key": "v3_5",
+   "vill": 3,
+   "name": "西海岸·副本门2",
+   "box": {
+    "x0": 9,
+    "y0": 114,
+    "x1": 889,
+    "y1": 302
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 6,
+   "map": "HendonMyre/Sky_WestCoast2.map",
+   "rect": [
+    408,
+    113,
+    443,
+    134
+   ],
+   "type": "dungeon gate",
+   "extra": "4",
+   "key": "v3_6",
+   "vill": 3,
+   "name": "西海岸·天空之城2",
+   "box": {
+    "x0": 11,
+    "y0": 239,
+    "x1": 878,
+    "y1": 351
+   },
+   "npcs": [
+    {
+     "id": 60,
+     "name": "（副本门NPC·待核对）",
+     "x": 246,
+     "y": 236,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+    }
+   ],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 7,
+   "map": "HendonMyre/West2Death.map",
+   "rect": [
+    364,
+    141,
+    416,
+    163
+   ],
+   "type": "dungeon gate",
+   "extra": "100",
+   "key": "v3_7",
+   "vill": 3,
+   "name": "西海岸·通往死亡峡谷",
+   "box": {
+    "x0": 20,
+    "y0": 232,
+    "x1": 886,
+    "y1": 354
+   },
+   "npcs": [
+    {
+     "id": 72,
+     "name": "（副本门NPC·待核对）",
+     "x": 524,
+     "y": 194,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+    }
+   ],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 8,
+   "map": "HendonMyre/West_Ura.map",
+   "rect": null,
+   "type": "normal",
+   "extra": null,
+   "key": "v3_8",
+   "vill": 3,
+   "name": "西海岸·韦斯特街",
+   "box": {
+    "x0": 18,
+    "y0": 209,
+    "x1": 879,
+    "y1": 358
+   },
+   "npcs": [],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 10,
+    "store": 3,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 9,
+   "map": "HendonMyre/West2Fallen.map",
+   "rect": null,
+   "type": "dungeon gate",
+   "extra": "9",
+   "key": "v3_9",
+   "vill": 3,
+   "name": "西海岸·堕落之都入口",
+   "box": {
+    "x0": 10,
+    "y0": 211,
+    "x1": 874,
+    "y1": 345
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 10,
+   "map": "HendonMyre/West2Stranger.map",
+   "rect": null,
+   "type": "dungeon gate",
+   "extra": "10",
+   "key": "v3_10",
+   "vill": 3,
+   "name": "西海岸·陌路者要塞入口",
+   "box": {
+    "x0": 19,
+    "y0": 207,
+    "x1": 872,
+    "y1": 346
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 0,
+   "map": "Alfhlyra/Alfhlyra.map",
+   "rect": [
+    350,
+    307,
+    502,
+    335
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v4_0",
+   "vill": 4,
+   "name": "阿法利亚·主街",
+   "box": {
+    "x0": 16,
+    "y0": 129,
+    "x1": 2439,
+    "y1": 469
+   },
+   "npcs": [
+    {
+     "id": 44,
+     "name": "骑士洛巴赫",
+     "x": 2138,
+     "y": 128,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+    },
+    {
+     "id": 26,
+     "name": "克伦特",
+     "x": 1971,
+     "y": 152,
+     "dir": "right",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+    },
+    {
+     "id": 23,
+     "name": "加尔",
+     "x": 321,
+     "y": 179,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+    },
+    {
+     "id": 24,
+     "name": "阿尔伯特·伯恩斯坦",
+     "x": 1582,
+     "y": 180,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+    },
+    {
+     "id": 25,
+     "name": "布莱斯",
+     "x": 1117,
+     "y": 182,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "阿法利亚营地 NPC 池（按 x 排序推断，待核对）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 49,
+    "store": 12,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 1,
+   "map": "Alfhlyra/Gate_Alfh.map",
+   "rect": [
+    376,
+    299,
+    391,
+    305
+   ],
+   "type": "gate",
+   "extra": "474 234",
+   "key": "v4_1",
+   "vill": 4,
+   "name": "阿法利亚·赛丽亚房间",
+   "box": {
+    "x0": 329,
+    "y0": 165,
+    "x1": 616,
+    "y1": 335
+   },
+   "npcs": [
+    {
+     "id": 2,
+     "name": "赛丽亚·克鲁敏",
+     "x": 477,
+     "y": 160,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 32,
+     "name": "邮箱",
+     "x": 691,
+     "y": 163,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 22,
+     "name": "角色仓库",
+     "x": 269,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+     "conf_cn": "已证实"
+    }
+   ],
+   "type_cn": "赛丽亚房间",
+   "color": "#ff9f43",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 2,
+   "map": "Alfhlyra/D_Alfhlyra.map",
+   "rect": [
+    508,
+    310,
+    551,
+    333
+   ],
+   "type": "dungeon gate",
+   "extra": "5",
+   "key": "v4_2",
+   "vill": 4,
+   "name": "阿法利亚·副本门",
+   "box": {
+    "x0": 17,
+    "y0": 173,
+    "x1": 1013,
+    "y1": 323
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 3,
+   "map": "Alfhlyra/D_Alfhlyra2.map",
+   "rect": [
+    433,
+    350,
+    478,
+    378
+   ],
+   "type": "dungeon gate",
+   "extra": "11",
+   "key": "v4_3",
+   "vill": 4,
+   "name": "阿法利亚·副本门2",
+   "box": {
+    "x0": 17,
+    "y0": 141,
+    "x1": 1013,
+    "y1": 320
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 4,
+   "map": "Alfhlyra/D_Alfhlyra3.map",
+   "rect": [
+    433,
+    350,
+    478,
+    378
+   ],
+   "type": "dungeon gate",
+   "extra": "13",
+   "key": "v4_4",
+   "vill": 4,
+   "name": "阿法利亚·副本门3",
+   "box": {
+    "x0": 193,
+    "y0": 143,
+    "x1": 1076,
+    "y1": 321
+   },
+   "npcs": [
+    {
+     "id": 62,
+     "name": "（副本门NPC·待核对）",
+     "x": 574,
+     "y": 153,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "副本门区域，NPC 类型未知（可能是守卫/商人/传送点）"
+    }
+   ],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 5,
+   "map": "Elvengard/Elven2Alfh.map",
+   "rect": [
+    301,
+    309,
+    331,
+    332
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v4_5",
+   "vill": 4,
+   "name": "阿法利亚·通往艾尔文",
+   "box": {
+    "x0": 106,
+    "y0": 161,
+    "x1": 885,
+    "y1": 321
+   },
+   "npcs": [],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 2,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 0,
+   "map": "StormPass/StormPass.map",
+   "rect": [
+    122,
+    106,
+    209,
+    145
+   ],
+   "type": "normal",
+   "extra": null,
+   "key": "v5_0",
+   "vill": 5,
+   "name": "斯顿雪域·主街",
+   "box": {
+    "x0": 40,
+    "y0": 354,
+    "x1": 2203,
+    "y1": 915
+   },
+   "npcs": [
+    {
+     "id": 41,
+     "name": "敏泰",
+     "x": 473,
+     "y": 385,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+    },
+    {
+     "id": 42,
+     "name": "奥尔卡",
+     "x": 761,
+     "y": 389,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+    },
+    {
+     "id": 39,
+     "name": "巴尔雷娜",
+     "x": 1569,
+     "y": 680,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+    },
+    {
+     "id": 40,
+     "name": "雷诺",
+     "x": 777,
+     "y": 798,
+     "dir": "left",
+     "override": false,
+     "conf": "likely",
+     "conf_cn": "较可信",
+     "basis": "斯顿雪域 4 个（wiki 清单数量吻合）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 21,
+    "store": 6,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 1,
+   "map": "StormPass/Gate_Storm.map",
+   "rect": [
+    162,
+    96,
+    177,
+    106
+   ],
+   "type": "gate",
+   "extra": "474 234",
+   "key": "v5_1",
+   "vill": 5,
+   "name": "斯顿雪域·赛丽亚房间",
+   "box": {
+    "x0": 329,
+    "y0": 165,
+    "x1": 616,
+    "y1": 335
+   },
+   "npcs": [
+    {
+     "id": 2,
+     "name": "赛丽亚·克鲁敏",
+     "x": 477,
+     "y": 160,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 32,
+     "name": "邮箱",
+     "x": 691,
+     "y": 163,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 22,
+     "name": "角色仓库",
+     "x": 269,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+     "conf_cn": "已证实"
+    }
+   ],
+   "type_cn": "赛丽亚房间",
+   "color": "#ff9f43",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 2,
+   "map": "StormPass/D_StormPass.map",
+   "rect": [
+    83,
+    98,
+    119,
+    122
+   ],
+   "type": "dungeon gate",
+   "extra": "6",
+   "key": "v5_2",
+   "vill": 5,
+   "name": "斯顿雪域·副本门",
+   "box": {
+    "x0": 22,
+    "y0": 353,
+    "x1": 862,
+    "y1": 583
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 3,
+   "map": "StormPass/D_StormPass2.map",
+   "rect": [
+    83,
+    128,
+    119,
+    152
+   ],
+   "type": "dungeon gate",
+   "extra": "6",
+   "key": "v5_3",
+   "vill": 5,
+   "name": "斯顿雪域·副本门2",
+   "box": {
+    "x0": 22,
+    "y0": 353,
+    "x1": 862,
+    "y1": 583
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 0,
+   "map": "Gent/Gent_Market.map",
+   "rect": null,
+   "type": "normal",
+   "extra": null,
+   "key": "v6_0",
+   "vill": 6,
+   "name": "根特·市场街",
+   "box": {
+    "x0": 18,
+    "y0": 147,
+    "x1": 1550,
+    "y1": 334
+   },
+   "npcs": [
+    {
+     "id": 56,
+     "name": "甘特",
+     "x": 389,
+     "y": 182,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "根特市场街（待核对）"
+    },
+    {
+     "id": 57,
+     "name": "梅尔文·里克特",
+     "x": 1207,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "根特市场街（待核对）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 17,
+    "store": 5,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 1,
+   "map": "Gent/Gent_Workshop.map",
+   "rect": null,
+   "type": "normal",
+   "extra": null,
+   "key": "v6_1",
+   "vill": 6,
+   "name": "根特·工坊街",
+   "box": {
+    "x0": 17,
+    "y0": 158,
+    "x1": 1995,
+    "y1": 354
+   },
+   "npcs": [
+    {
+     "id": 58,
+     "name": "沙影贝利特",
+     "x": 1593,
+     "y": 190,
+     "dir": "right",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "根特工坊街（待核对）"
+    },
+    {
+     "id": 59,
+     "name": "泽丁·施奈德",
+     "x": 528,
+     "y": 202,
+     "dir": "right",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "根特工坊街（待核对）"
+    }
+   ],
+   "type_cn": "街道",
+   "color": "#4a9eff",
+   "counts": {
+    "stand": 21,
+    "store": 6,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 2,
+   "map": "Gent/Gent2Ant1.map",
+   "rect": null,
+   "type": "dungeon gate",
+   "extra": "12",
+   "key": "v6_2",
+   "vill": 6,
+   "name": "根特·副本门1",
+   "box": {
+    "x0": 10,
+    "y0": 139,
+    "x1": 995,
+    "y1": 270
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 3,
+   "map": "Gent/Gent2Ant2.map",
+   "rect": null,
+   "type": "dungeon gate",
+   "extra": "12",
+   "key": "v6_3",
+   "vill": 6,
+   "name": "根特·副本门2",
+   "box": {
+    "x0": 10,
+    "y0": 139,
+    "x1": 995,
+    "y1": 270
+   },
+   "npcs": [],
+   "type_cn": "副本门",
+   "color": "#e74c3c",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 2
+   },
+   "exists": true
+  },
+  {
+   "a": 4,
+   "map": "Gent/Gate_Gent.map",
+   "rect": null,
+   "type": "gate",
+   "extra": "474 234",
+   "key": "v6_4",
+   "vill": 6,
+   "name": "根特·赛丽亚房间",
+   "box": {
+    "x0": 329,
+    "y0": 165,
+    "x1": 616,
+    "y1": 335
+   },
+   "npcs": [
+    {
+     "id": 2,
+     "name": "赛丽亚·克鲁敏",
+     "x": 477,
+     "y": 160,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间中央（可走区 x[398,553] 正中，y=160 高于地面）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 32,
+     "name": "邮箱",
+     "x": 691,
+     "y": 163,
+     "dir": "right",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间右侧（x=691 > 可走区右界 616，用户实测）",
+     "conf_cn": "已证实"
+    },
+    {
+     "id": 22,
+     "name": "角色仓库",
+     "x": 269,
+     "y": 184,
+     "dir": "left",
+     "override": false,
+     "conf": "solid",
+     "basis": "赛丽亚房间左侧（x=269 < 可走区左界 398，用户实测）",
+     "conf_cn": "已证实"
+    }
+   ],
+   "type_cn": "赛丽亚房间",
+   "color": "#ff9f43",
+   "counts": {
+    "stand": 0,
+    "store": 0,
+    "decomp": 0
+   },
+   "exists": true
+  },
+  {
+   "a": 5,
+   "map": "Gent/Imperial_Palace.map",
+   "rect": null,
+   "type": "use private store",
+   "extra": "0 [normal]",
+   "key": "v6_5",
+   "vill": 6,
+   "name": "根特·皇宫",
+   "box": {
+    "x0": 8,
+    "y0": 233,
+    "x1": 891,
+    "y1": 351
+   },
+   "npcs": [
+    {
+     "id": 133,
+     "name": "皇女艾丽婕",
+     "x": 449,
+     "y": 99,
+     "dir": "right",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "根特皇宫（待核对）"
+    },
+    {
+     "id": 140,
+     "name": "马琳·基希卡",
+     "x": 583,
+     "y": 231,
+     "dir": "right",
+     "override": false,
+     "conf": "guess",
+     "conf_cn": "待核对",
+     "basis": "根特皇宫（待核对）"
+    }
+   ],
+   "type_cn": "街道（可摆摊）",
+   "color": "#2ecc71",
+   "counts": {
+    "stand": 2,
+    "store": 1,
+    "decomp": 0
+   },
+   "exists": true
+  }
+ ],
+ "links": [
+  {
+   "a": "v1_0",
+   "b": "v1_1",
+   "kind": "near",
+   "dir": "v",
+   "x": 405,
+   "y": 240,
+   "x1": 405,
+   "y1": 242,
+   "x2": 405,
+   "y2": 239
+  },
+  {
+   "a": "v1_0",
+   "b": "v1_2",
+   "kind": "near",
+   "dir": "h",
+   "x": 441,
+   "y": 254,
+   "x1": 438,
+   "y1": 254,
+   "x2": 444,
+   "y2": 254
+  },
+  {
+   "a": "v1_0",
+   "b": "v2_1",
+   "kind": "near",
+   "dir": "h",
+   "x": 367,
+   "y": 256,
+   "x1": 372,
+   "y1": 256,
+   "x2": 363,
+   "y2": 256
+  },
+  {
+   "a": "v1_1",
+   "b": "v3_0",
+   "kind": "near",
+   "dir": "v",
+   "x": 405,
+   "y": 222,
+   "x1": 405,
+   "y1": 230,
+   "x2": 405,
+   "y2": 214
+  },
+  {
+   "a": "v2_0",
+   "b": "v2_1",
+   "kind": "near",
+   "dir": "v",
+   "x": 267,
+   "y": 237,
+   "x1": 267,
+   "y1": 230,
+   "x2": 267,
+   "y2": 245
+  },
+  {
+   "a": "v2_0",
+   "b": "v2_2",
+   "kind": "near",
+   "dir": "v",
+   "x": 256,
+   "y": 192,
+   "x1": 256,
+   "y1": 201,
+   "x2": 256,
+   "y2": 183
+  },
+  {
+   "a": "v2_0",
+   "b": "v2_4",
+   "kind": "near",
+   "dir": "v",
+   "x": 322,
+   "y": 194,
+   "x1": 322,
+   "y1": 201,
+   "x2": 322,
+   "y2": 187
+  },
+  {
+   "a": "v2_0",
+   "b": "v2_6",
+   "kind": "near",
+   "dir": "h",
+   "x": 170,
+   "y": 215,
+   "x1": 175,
+   "y1": 215,
+   "x2": 166,
+   "y2": 215
+  },
+  {
+   "a": "v2_0",
+   "b": "v2_7",
+   "kind": "near",
+   "dir": "v",
+   "x": 187,
+   "y": 236,
+   "x1": 187,
+   "y1": 230,
+   "x2": 187,
+   "y2": 242
+  },
+  {
+   "a": "v2_0",
+   "b": "v2_8",
+   "kind": "near",
+   "dir": "v",
+   "x": 194,
+   "y": 191,
+   "x1": 194,
+   "y1": 201,
+   "x2": 194,
+   "y2": 182
+  },
+  {
+   "a": "v2_1",
+   "b": "v2_7",
+   "kind": "near",
+   "dir": "h",
+   "x": 204,
+   "y": 257,
+   "x1": 209,
+   "y1": 257,
+   "x2": 200,
+   "y2": 257
+  },
+  {
+   "a": "v2_2",
+   "b": "v2_5",
+   "kind": "near",
+   "dir": "v",
+   "x": 264,
+   "y": 156,
+   "x1": 264,
+   "y1": 155,
+   "x2": 264,
+   "y2": 157
+  },
+  {
+   "a": "v2_2",
+   "b": "v2_8",
+   "kind": "near",
+   "dir": "h",
+   "x": 215,
+   "y": 168,
+   "x1": 218,
+   "y1": 168,
+   "x2": 213,
+   "y2": 168
+  },
+  {
+   "a": "v2_4",
+   "b": "v3_0",
+   "kind": "near",
+   "dir": "v",
+   "x": 352,
+   "y": 188,
+   "x1": 352,
+   "y1": 187,
+   "x2": 352,
+   "y2": 190
+  },
+  {
+   "a": "v2_4",
+   "b": "v3_2",
+   "kind": "near",
+   "dir": "h",
+   "x": 367,
+   "y": 183,
+   "x1": 358,
+   "y1": 183,
+   "x2": 376,
+   "y2": 183
+  },
+  {
+   "a": "v2_8",
+   "b": "v5_0",
+   "kind": "near",
+   "dir": "v",
+   "x": 192,
+   "y": 149,
+   "x1": 192,
+   "y1": 154,
+   "x2": 192,
+   "y2": 145
+  },
+  {
+   "a": "v2_9",
+   "b": "v5_0",
+   "kind": "near",
+   "dir": "v",
+   "x": 207,
+   "y": 102,
+   "x1": 207,
+   "y1": 98,
+   "x2": 207,
+   "y2": 106
+  },
+  {
+   "a": "v3_0",
+   "b": "v3_2",
+   "kind": "near",
+   "dir": "v",
+   "x": 382,
+   "y": 189,
+   "x1": 382,
+   "y1": 190,
+   "x2": 382,
+   "y2": 188
+  },
+  {
+   "a": "v3_0",
+   "b": "v3_3",
+   "kind": "near",
+   "dir": "h",
+   "x": 508,
+   "y": 202,
+   "x1": 506,
+   "y1": 202,
+   "x2": 511,
+   "y2": 202
+  },
+  {
+   "a": "v3_0",
+   "b": "v3_5",
+   "kind": "near",
+   "dir": "v",
+   "x": 501,
+   "y": 216,
+   "x1": 501,
+   "y1": 214,
+   "x2": 501,
+   "y2": 218
+  },
+  {
+   "a": "v3_1",
+   "b": "v3_2",
+   "kind": "near",
+   "dir": "v",
+   "x": 382,
+   "y": 171,
+   "x1": 382,
+   "y1": 163,
+   "x2": 382,
+   "y2": 179
+  },
+  {
+   "a": "v3_1",
+   "b": "v3_4",
+   "kind": "near",
+   "dir": "h",
+   "x": 420,
+   "y": 153,
+   "x1": 416,
+   "y1": 153,
+   "x2": 425,
+   "y2": 153
+  },
+  {
+   "a": "v3_1",
+   "b": "v3_6",
+   "kind": "near",
+   "dir": "v",
+   "x": 412,
+   "y": 137,
+   "x1": 412,
+   "y1": 141,
+   "x2": 412,
+   "y2": 134
+  },
+  {
+   "a": "v3_2",
+   "b": "v3_7",
+   "kind": "near",
+   "dir": "v",
+   "x": 382,
+   "y": 171,
+   "x1": 382,
+   "y1": 179,
+   "x2": 382,
+   "y2": 163
+  },
+  {
+   "a": "v3_3",
+   "b": "v3_5",
+   "kind": "near",
+   "dir": "v",
+   "x": 519,
+   "y": 216,
+   "x1": 519,
+   "y1": 214,
+   "x2": 519,
+   "y2": 218
+  },
+  {
+   "a": "v3_4",
+   "b": "v3_6",
+   "kind": "near",
+   "dir": "v",
+   "x": 434,
+   "y": 139,
+   "x1": 434,
+   "y1": 144,
+   "x2": 434,
+   "y2": 134
+  },
+  {
+   "a": "v3_4",
+   "b": "v3_7",
+   "kind": "near",
+   "dir": "h",
+   "x": 420,
+   "y": 153,
+   "x1": 425,
+   "y1": 153,
+   "x2": 416,
+   "y2": 153
+  },
+  {
+   "a": "v3_6",
+   "b": "v3_7",
+   "kind": "near",
+   "dir": "v",
+   "x": 412,
+   "y": 137,
+   "x1": 412,
+   "y1": 134,
+   "x2": 412,
+   "y2": 141
+  },
+  {
+   "a": "v4_0",
+   "b": "v4_1",
+   "kind": "near",
+   "dir": "v",
+   "x": 383,
+   "y": 306,
+   "x1": 383,
+   "y1": 307,
+   "x2": 383,
+   "y2": 305
+  },
+  {
+   "a": "v4_0",
+   "b": "v4_2",
+   "kind": "near",
+   "dir": "h",
+   "x": 505,
+   "y": 321,
+   "x1": 502,
+   "y1": 321,
+   "x2": 508,
+   "y2": 321
+  },
+  {
+   "a": "v4_0",
+   "b": "v4_3",
+   "kind": "near",
+   "dir": "v",
+   "x": 455,
+   "y": 342,
+   "x1": 455,
+   "y1": 335,
+   "x2": 455,
+   "y2": 350
+  },
+  {
+   "a": "v4_0",
+   "b": "v4_4",
+   "kind": "near",
+   "dir": "v",
+   "x": 455,
+   "y": 342,
+   "x1": 455,
+   "y1": 335,
+   "x2": 455,
+   "y2": 350
+  },
+  {
+   "a": "v4_0",
+   "b": "v4_5",
+   "kind": "near",
+   "dir": "h",
+   "x": 340,
+   "y": 320,
+   "x1": 350,
+   "y1": 320,
+   "x2": 331,
+   "y2": 320
+  },
+  {
+   "a": "v5_0",
+   "b": "v5_1",
+   "kind": "near",
+   "dir": "v",
+   "x": 169,
+   "y": 106,
+   "x1": 169,
+   "y1": 106,
+   "x2": 169,
+   "y2": 106
+  },
+  {
+   "a": "v5_0",
+   "b": "v5_2",
+   "kind": "near",
+   "dir": "h",
+   "x": 120,
+   "y": 114,
+   "x1": 122,
+   "y1": 114,
+   "x2": 119,
+   "y2": 114
+  },
+  {
+   "a": "v5_0",
+   "b": "v5_3",
+   "kind": "near",
+   "dir": "h",
+   "x": 120,
+   "y": 136,
+   "x1": 122,
+   "y1": 136,
+   "x2": 119,
+   "y2": 136
+  },
+  {
+   "a": "v5_2",
+   "b": "v5_3",
+   "kind": "near",
+   "dir": "v",
+   "x": 101,
+   "y": 125,
+   "x1": 101,
+   "y1": 122,
+   "x2": 101,
+   "y2": 128
+  },
+  {
+   "a": "v1_1",
+   "b": "v1_2",
+   "kind": "gate",
+   "x": 431,
+   "y": 244
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_0",
+   "kind": "gate",
+   "x": 257,
+   "y": 184
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_1",
+   "kind": "gate",
+   "x": 275,
+   "y": 205
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_3",
+   "kind": "gate",
+   "x": 268,
+   "y": 132
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_4",
+   "kind": "gate",
+   "x": 301,
+   "y": 165
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_6",
+   "kind": "gate",
+   "x": 207,
+   "y": 184
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_7",
+   "kind": "gate",
+   "x": 224,
+   "y": 204
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_8",
+   "kind": "gate",
+   "x": 229,
+   "y": 160
+  },
+  {
+   "a": "v2_5",
+   "b": "v2_9",
+   "kind": "gate",
+   "x": 244,
+   "y": 120
+  },
+  {
+   "a": "v3_2",
+   "b": "v3_3",
+   "kind": "gate",
+   "x": 454,
+   "y": 192
+  },
+  {
+   "a": "v3_2",
+   "b": "v3_4",
+   "kind": "gate",
+   "x": 412,
+   "y": 168
+  },
+  {
+   "a": "v3_2",
+   "b": "v3_5",
+   "kind": "gate",
+   "x": 446,
+   "y": 206
+  },
+  {
+   "a": "v3_2",
+   "b": "v3_6",
+   "kind": "gate",
+   "x": 403,
+   "y": 153
+  },
+  {
+   "a": "v4_1",
+   "b": "v4_2",
+   "kind": "gate",
+   "x": 456,
+   "y": 311
+  },
+  {
+   "a": "v4_1",
+   "b": "v4_3",
+   "kind": "gate",
+   "x": 419,
+   "y": 333
+  },
+  {
+   "a": "v4_1",
+   "b": "v4_4",
+   "kind": "gate",
+   "x": 419,
+   "y": 333
+  },
+  {
+   "a": "v4_1",
+   "b": "v4_5",
+   "kind": "gate",
+   "x": 349,
+   "y": 311
+  },
+  {
+   "a": "v5_1",
+   "b": "v5_2",
+   "kind": "gate",
+   "x": 135,
+   "y": 105
+  },
+  {
+   "a": "v5_1",
+   "b": "v5_3",
+   "kind": "gate",
+   "x": 135,
+   "y": 120
+  }
+ ]
+}

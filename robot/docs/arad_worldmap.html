@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>阿拉德大陆 · 世界地图（PVF 精确布局）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:20px;background:#14110d;color:#e8e0d0;
+     font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+h1{font-size:20px;margin:0 0 6px;color:#ffd966}
+.sub{color:#9c8f78;font-size:12px;margin-bottom:16px;line-height:1.7}
+.wrap{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}
+.mapbox{flex:0 0 auto;border:2px solid #4a3f30;border-radius:8px;overflow:auto;
+        max-width:100%;max-height:88vh;background:#1e1913}
+.legend{display:flex;gap:14px;font-size:12px;color:#9c8f78;margin-bottom:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:4px;
+          vertical-align:-1px}
+table{border-collapse:collapse;font-size:12px;flex:1;min-width:520px}
+th{background:#2a231a;color:#ffd966;padding:7px 9px;text-align:left;position:sticky;top:0;
+   border-bottom:2px solid #4a3f30}
+td{padding:6px 9px;border-bottom:1px solid #2a231a;vertical-align:top}
+tr:hover{background:#221c15}
+code{color:#8ab4f8;font-size:11px}
+.npcs{color:#ffcc00;font-size:11px}
+.t-normal{color:#4a9eff}.t-gate{color:#ff9f43}
+.t-dungeongate{color:#e74c3c}.t-useprivatestore{color:#2ecc71}
+.area:hover rect{fill-opacity:1;filter:url(#glow)}
+</style></head><body>
+<h1>阿拉德大陆 · 世界地图（PVF 精确布局）</h1>
+<div class="sub">
+布局坐标直接来自 <code>town/*.twn</code> 的 <code>[minimap rect]</code> —— 与游戏内 Town Map 完全一致。<br>
+矩形大小 = 该区域在城镇地图上的占地；鼠标悬停看详情，右侧表格是完整数据。<b>连线</b>=城镇互通道路。
+</div>
+<div class="legend">
+  <span><i style="background:#4a9eff"></i>街道</span>
+  <span><i style="background:#ff9f43"></i>赛丽亚房间</span>
+  <span><i style="background:#e74c3c"></i>副本门</span>
+  <span><i style="background:#2ecc71"></i>可摆摊</span>
+</div>
+<div class="wrap">
+  <div class="mapbox"><svg xmlns="http://www.w3.org/2000/svg" width="3735" height="1910" viewBox="0 0 3735 1910" font-family="Microsoft YaHei,sans-serif">
+<defs><radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0%" stop-color="#5a4a32"/><stop offset="100%" stop-color="#2a2118"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<line x1="1810.0" y1="1095.0" x2="1035.0" y2="897.5" stroke="#8a7355" stroke-width="7" stroke-dasharray="14 10" opacity="0.55"/>
+<line x1="757.5" y1="660.0" x2="612.5" y2="447.5" stroke="#8a7355" stroke-width="7" stroke-dasharray="14 10" opacity="0.55"/>
+<line x1="1215.0" y1="1107.5" x2="1917.5" y2="830.0" stroke="#8a7355" stroke-width="7" stroke-dasharray="14 10" opacity="0.55"/>
+<line x1="1365.0" y1="1422.5" x2="1810.0" y2="1095.0" stroke="#8a7355" stroke-width="7" stroke-dasharray="14 10" opacity="0.55"/>
+<g class="area"><title>艾尔文防线 · a0 艾尔文主街&#10;地图: Elvengard/Elvengard.map&#10;可走: 1548×142  X[10,1558] Y[196,338]&#10;NPC: 卡坤(1335,173), 赛丽亚(445,186)</title>
+<rect x="1645.0" y="1030.0" width="330.0" height="130.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1810.0" y="1099.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">艾尔文主街</text>
+</g>
+<g class="area"><title>艾尔文防线 · a1 赛丽亚房间&#10;地图: Elvengard/Gate.map&#10;可走: 155×170  X[398,553] Y[165,335]&#10;NPC: 无</title>
+<rect x="1780.0" y="970.0" width="65.0" height="45.0" rx="3" fill="#ff9f43" fill-opacity="0.75" stroke="#ff9f43" stroke-width="2"/>
+</g>
+<g class="area"><title>艾尔文防线 · a2 格兰之森入口&#10;地图: Elvengard/D_Elvengard.map&#10;可走: 871×128  X[7,878] Y[192,320]&#10;NPC: 无</title>
+<rect x="2005.0" y="1030.0" width="145.0" height="125.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="2077.5" y="1096.5" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">格兰之森入口</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a0 主街(凯丽)&#10;地图: HendonMyre/Hendon.map&#10;可走: 3555×220  X[9,3564] Y[226,446]&#10;NPC: 艾丽丝(230,184), 卡妮娜(524,190), 凯丽(2007,210), 洛巴赫(838,209), 风振(2640,165)</title>
+<rect x="660.0" y="825.0" width="750.0" height="145.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1035.0" y="901.5" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">主街(凯丽)</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a1 市政街&#10;地图: HendonMyre/Hendon_City.map&#10;可走: 3774×108  X[13,3787] Y[223,331]&#10;NPC: 米内特(2917,188), 炼金术士(1347,201), 加尔(3294,210), 诺顿(2275,215)</title>
+<rect x="830.0" y="1045.0" width="770.0" height="125.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1215.0" y="1111.5" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">市政街</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a2 拍卖行街&#10;地图: HendonMyre/Hendon_Auction.map&#10;可走: 1993×116  X[12,2005] Y[221,337]&#10;NPC: NPC(559,192), 商人(249,198), 蕾雅(863,203), G.S.D(1944,208), 夏洛克(1646,209)</title>
+<rect x="875.0" y="595.0" width="385.0" height="140.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1067.5" y="669.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">拍卖行街</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a3 北街&#10;地图: HendonMyre/Hendon_Ura.map&#10;可走: 956×120  X[7,963] Y[211,331]&#10;NPC: NPC(340,191), 博肯(619,193)</title>
+<rect x="1060.0" y="325.0" width="185.0" height="110.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1152.5" y="384.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">北街</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a4 月光酒馆&#10;地图: HendonMyre/Hendon_Pub.map&#10;可走: 1183×151  X[81,1264] Y[172,323]&#10;NPC: 无</title>
+<rect x="1385.0" y="655.0" width="190.0" height="100.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="1480.0" y="709.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">月光酒馆</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a5 赛丽亚房间&#10;地图: HendonMyre/Gate_Hendon.map&#10;可走: 155×170  X[398,553] Y[165,335]&#10;NPC: 无</title>
+<rect x="1075.0" y="565.0" width="65.0" height="40.0" rx="3" fill="#ff9f43" fill-opacity="0.75" stroke="#ff9f43" stroke-width="2"/>
+</g>
+<g class="area"><title>赫顿玛尔 · a6 洛兰入口&#10;地图: HendonMyre/D_Hendon.map&#10;可走: 611×158  X[275,886] Y[144,302]&#10;NPC: 无</title>
+<rect x="465.0" y="825.0" width="150.0" height="140.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="540.0" y="899.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">洛兰入口</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a7 副本门2&#10;地图: HendonMyre/D_Hendon2.map&#10;可走: 611×158  X[275,886] Y[144,302]&#10;NPC: 无</title>
+<rect x="635.0" y="1030.0" width="150.0" height="140.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="710.0" y="1104.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门2</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a8 通往斯顿&#10;地图: HendonMyre/Hendon2Storm.map&#10;可走: 859×124  X[17,876] Y[217,341]&#10;NPC: 无</title>
+<rect x="665.0" y="590.0" width="185.0" height="140.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="757.5" y="664.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">通往斯顿</text>
+</g>
+<g class="area"><title>赫顿玛尔 · a9 通往北方&#10;地图: HendonMyre/Hendon2North.map&#10;可走: 853×139  X[23,876] Y[210,349]&#10;NPC: 无</title>
+<rect x="810.0" y="200.0" width="190.0" height="110.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="905.0" y="259.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">通往北方</text>
+</g>
+<g class="area"><title>西海岸 · a0 西海岸主街&#10;地图: HendonMyre/WestCoast.map&#10;可走: 2892×227  X[8,2900] Y[226,453]&#10;NPC: 赛丽亚(2492,182), 迪莱(1876,200), 罗莉安(1206,206), 雅妮丝(2195,208), 暗精灵(2308,211)</title>
+<rect x="1520.0" y="770.0" width="795.0" height="120.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1917.5" y="834.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">西海岸主街</text>
+</g>
+<g class="area"><title>西海岸 · a1 魔法师公会街&#10;地图: HendonMyre/WestCoast_Magic.map&#10;可走: 1751×108  X[25,1776] Y[222,330]&#10;NPC: 占卜师(1527,190), 桑德尔(630,209), 布万加(1059,210)</title>
+<rect x="1605.0" y="525.0" width="260.0" height="110.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1735.0" y="584.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">魔法师公会街</text>
+</g>
+<g class="area"><title>西海岸 · a2 赛丽亚房间&#10;地图: HendonMyre/Gate_West.map&#10;可走: 155×170  X[398,553] Y[165,335]&#10;NPC: 无</title>
+<rect x="1665.0" y="715.0" width="65.0" height="45.0" rx="3" fill="#ff9f43" fill-opacity="0.75" stroke="#ff9f43" stroke-width="2"/>
+</g>
+<g class="area"><title>西海岸 · a3 格兰之森入口&#10;地图: HendonMyre/D_WestCoast.map&#10;可走: 880×188  X[9,889] Y[114,302]&#10;NPC: 无</title>
+<rect x="2340.0" y="770.0" width="155.0" height="120.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="2417.5" y="834.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">格兰之森入口</text>
+</g>
+<g class="area"><title>西海岸 · a4 天空之城入口&#10;地图: HendonMyre/Sky_WestCoast.map&#10;可走: 865×70  X[13,878] Y[266,336]&#10;NPC: 无</title>
+<rect x="1910.0" y="540.0" width="170.0" height="100.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="1995.0" y="594.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">天空之城入口</text>
+</g>
+<g class="area"><title>西海岸 · a5 副本门2&#10;地图: HendonMyre/D_WestCoast2.map&#10;可走: 880×188  X[9,889] Y[114,302]&#10;NPC: 无</title>
+<rect x="2265.0" y="910.0" width="155.0" height="120.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="2342.5" y="974.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门2</text>
+</g>
+<g class="area"><title>西海岸 · a6 天空之城2&#10;地图: HendonMyre/Sky_WestCoast2.map&#10;可走: 865×71  X[13,878] Y[280,351]&#10;NPC: 无</title>
+<rect x="1825.0" y="385.0" width="175.0" height="105.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="1912.5" y="441.5" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">天空之城2</text>
+</g>
+<g class="area"><title>西海岸 · a7 死亡峡谷入口&#10;地图: HendonMyre/West2Death.map&#10;可走: 866×122  X[20,886] Y[232,354]&#10;NPC: 无</title>
+<rect x="1605.0" y="525.0" width="260.0" height="110.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="1735.0" y="584.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">死亡峡谷入口</text>
+</g>
+<g class="area"><title>阿法利亚临时营地 · a0 阿法利亚主街&#10;地图: Alfhlyra/Alfhlyra.map&#10;可走: 2423×258  X[16,2439] Y[184,442]&#10;NPC: NPC(2138,128), 辛达(1971,152), 分解机(321,179), 奥尔加(1582,180), 风振(1117,182)</title>
+<rect x="1535.0" y="1355.0" width="760.0" height="140.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1915.0" y="1429.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">阿法利亚主街</text>
+</g>
+<g class="area"><title>阿法利亚临时营地 · a1 赛丽亚房间&#10;地图: Alfhlyra/Gate_Alfh.map&#10;可走: 155×170  X[398,553] Y[165,335]&#10;NPC: 无</title>
+<rect x="1665.0" y="1315.0" width="75.0" height="30.0" rx="3" fill="#ff9f43" fill-opacity="0.75" stroke="#ff9f43" stroke-width="2"/>
+<text x="1702.5" y="1334.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">赛丽亚房间</text>
+</g>
+<g class="area"><title>阿法利亚临时营地 · a2 副本门&#10;地图: Alfhlyra/D_Alfhlyra.map&#10;可走: 874×150  X[17,891] Y[173,323]&#10;NPC: 无</title>
+<rect x="2325.0" y="1370.0" width="215.0" height="115.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="2432.5" y="1431.5" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门</text>
+</g>
+<g class="area"><title>阿法利亚临时营地 · a3 副本门2&#10;地图: Alfhlyra/D_Alfhlyra2.map&#10;可走: 874×150  X[17,891] Y[170,320]&#10;NPC: 无</title>
+<rect x="1950.0" y="1570.0" width="225.0" height="140.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="2062.5" y="1644.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门2</text>
+</g>
+<g class="area"><title>阿法利亚临时营地 · a4 副本门3&#10;地图: Alfhlyra/D_Alfhlyra3.map&#10;可走: 883×118  X[193,1076] Y[203,321]&#10;NPC: 无</title>
+<rect x="1950.0" y="1570.0" width="225.0" height="140.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="2062.5" y="1644.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门3</text>
+</g>
+<g class="area"><title>阿法利亚临时营地 · a5 通往艾尔文&#10;地图: Elvengard/Elven2Alfh.map&#10;可走: 779×128  X[106,885] Y[193,321]&#10;NPC: 无</title>
+<rect x="1290.0" y="1365.0" width="150.0" height="115.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="1365.0" y="1426.5" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">通往艾尔文</text>
+</g>
+<g class="area"><title>斯顿雪域 · a0 斯顿雪域主街&#10;地图: StormPass/StormPass.map&#10;可走: 1063×222  X[1140,2203] Y[693,915]&#10;NPC: NPC(473,385), NPC(761,389), NPC(1569,680), NPC(777,798)</title>
+<rect x="395.0" y="350.0" width="435.0" height="195.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="612.5" y="451.5" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">斯顿雪域主街</text>
+</g>
+<g class="area"><title>斯顿雪域 · a1 赛丽亚房间&#10;地图: StormPass/Gate_Storm.map&#10;可走: 155×170  X[398,553] Y[165,335]&#10;NPC: 无</title>
+<rect x="595.0" y="300.0" width="75.0" height="50.0" rx="3" fill="#ff9f43" fill-opacity="0.75" stroke="#ff9f43" stroke-width="2"/>
+<text x="632.5" y="329.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">赛丽亚房间</text>
+</g>
+<g class="area"><title>斯顿雪域 · a2 副本门&#10;地图: StormPass/D_StormPass.map&#10;可走: 840×131  X[22,862] Y[353,484]&#10;NPC: 无</title>
+<rect x="200.0" y="310.0" width="180.0" height="120.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="290.0" y="374.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门</text>
+</g>
+<g class="area"><title>斯顿雪域 · a3 副本门2&#10;地图: StormPass/D_StormPass2.map&#10;可走: 840×131  X[22,862] Y[353,484]&#10;NPC: 无</title>
+<rect x="200.0" y="460.0" width="180.0" height="120.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="290.0" y="524.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门2</text>
+</g>
+<g class="area"><title>根特 · a0 市场街&#10;地图: Gent/Gent_Market.map&#10;可走: 1532×129  X[18,1550] Y[205,334]&#10;NPC: NPC(389,182), NPC(1207,184)</title>
+<rect x="2785.0" y="1320.0" width="400.0" height="110.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="2985.0" y="1379.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">市场街</text>
+</g>
+<g class="area"><title>根特 · a1 工坊街&#10;地图: Gent/Gent_Workshop.map&#10;可走: 1978×121  X[17,1995] Y[210,331]&#10;NPC: NPC(1593,190), NPC(528,202)</title>
+<rect x="2785.0" y="1460.0" width="500.0" height="110.0" rx="3" fill="#4a9eff" fill-opacity="0.75" stroke="#4a9eff" stroke-width="2"/>
+<text x="3035.0" y="1519.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">工坊街</text>
+</g>
+<g class="area"><title>根特 · a2 副本门1&#10;地图: Gent/Gent2Ant1.map&#10;可走: 985×60  X[10,995] Y[161,221]&#10;NPC: 无</title>
+<rect x="3335.0" y="1320.0" width="200.0" height="110.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="3435.0" y="1379.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门1</text>
+</g>
+<g class="area"><title>根特 · a3 副本门2&#10;地图: Gent/Gent2Ant2.map&#10;可走: 985×60  X[10,995] Y[161,221]&#10;NPC: 无</title>
+<rect x="3335.0" y="1460.0" width="200.0" height="110.0" rx="3" fill="#e74c3c" fill-opacity="0.75" stroke="#e74c3c" stroke-width="2"/>
+<text x="3435.0" y="1519.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">副本门2</text>
+</g>
+<g class="area"><title>根特 · a4 赛丽亚房间&#10;地图: Gent/Gate_Gent.map&#10;可走: 155×170  X[398,553] Y[165,335]&#10;NPC: 无</title>
+<rect x="2945.0" y="1280.0" width="65.0" height="40.0" rx="3" fill="#ff9f43" fill-opacity="0.75" stroke="#ff9f43" stroke-width="2"/>
+</g>
+<g class="area"><title>根特 · a5 皇宫&#10;地图: Gent/Imperial_Palace.map&#10;可走: 883×26  X[8,891] Y[325,351]&#10;NPC: NPC(449,99), NPC(583,231)</title>
+<rect x="2685.0" y="1600.0" width="400.0" height="80.0" rx="3" fill="#2ecc71" fill-opacity="0.75" stroke="#2ecc71" stroke-width="2"/>
+<text x="2885.0" y="1644.0" text-anchor="middle" font-size="13" fill="#fff" pointer-events="none">皇宫</text>
+</g>
+<text x="1900.0" y="956.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffd966" stroke="#3a2f20" stroke-width="4" paint-order="stroke">艾尔文防线</text>
+<text x="997.0" y="186.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffd966" stroke="#3a2f20" stroke-width="4" paint-order="stroke">赫顿玛尔</text>
+<text x="1969.1" y="371.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffd966" stroke="#3a2f20" stroke-width="4" paint-order="stroke">西海岸</text>
+<text x="1923.3" y="1301.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffd966" stroke="#3a2f20" stroke-width="4" paint-order="stroke">阿法利亚临时营地</text>
+<text x="456.2" y="286.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffd966" stroke="#3a2f20" stroke-width="4" paint-order="stroke">斯顿雪域</text>
+<text x="3125.4" y="1266.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#ffd966" stroke="#3a2f20" stroke-width="4" paint-order="stroke">根特</text>
+</svg></div>
+  <table><thead><tr><th>城镇</th><th>area</th><th>区域名</th><th>地图文件</th><th>类型</th><th>可走尺寸</th><th>NPC（坐标）</th></tr></thead><tbody><tr><td>艾尔文防线</td><td>a0</td><td><b>艾尔文主街</b></td><td><code>Elvengard/Elvengard.map</code></td><td class="t-normal">街道</td><td>1548×142</td><td class="npcs">卡坤(1335,173), 赛丽亚(445,186)</td></tr><tr><td>艾尔文防线</td><td>a1</td><td><b>赛丽亚房间</b></td><td><code>Elvengard/Gate.map</code></td><td class="t-gate">赛丽亚房间</td><td>155×170</td><td class="npcs">-</td></tr><tr><td>艾尔文防线</td><td>a2</td><td><b>格兰之森入口</b></td><td><code>Elvengard/D_Elvengard.map</code></td><td class="t-dungeongate">副本门</td><td>871×128</td><td class="npcs">-</td></tr><tr><td>赫顿玛尔</td><td>a0</td><td><b>主街(凯丽)</b></td><td><code>HendonMyre/Hendon.map</code></td><td class="t-normal">街道</td><td>3555×220</td><td class="npcs">艾丽丝(230,184), 卡妮娜(524,190), 凯丽(2007,210), 洛巴赫(838,209), 风振(2640,165)</td></tr><tr><td>赫顿玛尔</td><td>a1</td><td><b>市政街</b></td><td><code>HendonMyre/Hendon_City.map</code></td><td class="t-normal">街道</td><td>3774×108</td><td class="npcs">米内特(2917,188), 炼金术士(1347,201), 加尔(3294,210), 诺顿(2275,215)</td></tr><tr><td>赫顿玛尔</td><td>a2</td><td><b>拍卖行街</b></td><td><code>HendonMyre/Hendon_Auction.map</code></td><td class="t-normal">街道</td><td>1993×116</td><td class="npcs">NPC(559,192), 商人(249,198), 蕾雅(863,203), G.S.D(1944,208), 夏洛克(1646,209)</td></tr><tr><td>赫顿玛尔</td><td>a3</td><td><b>北街</b></td><td><code>HendonMyre/Hendon_Ura.map</code></td><td class="t-normal">街道</td><td>956×120</td><td class="npcs">NPC(340,191), 博肯(619,193)</td></tr><tr><td>赫顿玛尔</td><td>a4</td><td><b>月光酒馆</b></td><td><code>HendonMyre/Hendon_Pub.map</code></td><td class="t-dungeongate">副本门</td><td>1183×151</td><td class="npcs">-</td></tr><tr><td>赫顿玛尔</td><td>a5</td><td><b>赛丽亚房间</b></td><td><code>HendonMyre/Gate_Hendon.map</code></td><td class="t-gate">赛丽亚房间</td><td>155×170</td><td class="npcs">-</td></tr><tr><td>赫顿玛尔</td><td>a6</td><td><b>洛兰入口</b></td><td><code>HendonMyre/D_Hendon.map</code></td><td class="t-dungeongate">副本门</td><td>611×158</td><td class="npcs">-</td></tr><tr><td>赫顿玛尔</td><td>a7</td><td><b>副本门2</b></td><td><code>HendonMyre/D_Hendon2.map</code></td><td class="t-dungeongate">副本门</td><td>611×158</td><td class="npcs">-</td></tr><tr><td>赫顿玛尔</td><td>a8</td><td><b>通往斯顿</b></td><td><code>HendonMyre/Hendon2Storm.map</code></td><td class="t-normal">街道</td><td>859×124</td><td class="npcs">-</td></tr><tr><td>赫顿玛尔</td><td>a9</td><td><b>通往北方</b></td><td><code>HendonMyre/Hendon2North.map</code></td><td class="t-dungeongate">副本门</td><td>853×139</td><td class="npcs">-</td></tr><tr><td>西海岸</td><td>a0</td><td><b>西海岸主街</b></td><td><code>HendonMyre/WestCoast.map</code></td><td class="t-normal">街道</td><td>2892×227</td><td class="npcs">赛丽亚(2492,182), 迪莱(1876,200), 罗莉安(1206,206), 雅妮丝(2195,208), 暗精灵(2308,211)</td></tr><tr><td>西海岸</td><td>a1</td><td><b>魔法师公会街</b></td><td><code>HendonMyre/WestCoast_Magic.map</code></td><td class="t-normal">街道</td><td>1751×108</td><td class="npcs">占卜师(1527,190), 桑德尔(630,209), 布万加(1059,210)</td></tr><tr><td>西海岸</td><td>a2</td><td><b>赛丽亚房间</b></td><td><code>HendonMyre/Gate_West.map</code></td><td class="t-gate">赛丽亚房间</td><td>155×170</td><td class="npcs">-</td></tr><tr><td>西海岸</td><td>a3</td><td><b>格兰之森入口</b></td><td><code>HendonMyre/D_WestCoast.map</code></td><td class="t-dungeongate">副本门</td><td>880×188</td><td class="npcs">-</td></tr><tr><td>西海岸</td><td>a4</td><td><b>天空之城入口</b></td><td><code>HendonMyre/Sky_WestCoast.map</code></td><td class="t-dungeongate">副本门</td><td>865×70</td><td class="npcs">-</td></tr><tr><td>西海岸</td><td>a5</td><td><b>副本门2</b></td><td><code>HendonMyre/D_WestCoast2.map</code></td><td class="t-dungeongate">副本门</td><td>880×188</td><td class="npcs">-</td></tr><tr><td>西海岸</td><td>a6</td><td><b>天空之城2</b></td><td><code>HendonMyre/Sky_WestCoast2.map</code></td><td class="t-dungeongate">副本门</td><td>865×71</td><td class="npcs">-</td></tr><tr><td>西海岸</td><td>a7</td><td><b>死亡峡谷入口</b></td><td><code>HendonMyre/West2Death.map</code></td><td class="t-dungeongate">副本门</td><td>866×122</td><td class="npcs">-</td></tr><tr><td>阿法利亚临时营地</td><td>a0</td><td><b>阿法利亚主街</b></td><td><code>Alfhlyra/Alfhlyra.map</code></td><td class="t-normal">街道</td><td>2423×258</td><td class="npcs">NPC(2138,128), 辛达(1971,152), 分解机(321,179), 奥尔加(1582,180), 风振(1117,182)</td></tr><tr><td>阿法利亚临时营地</td><td>a1</td><td><b>赛丽亚房间</b></td><td><code>Alfhlyra/Gate_Alfh.map</code></td><td class="t-gate">赛丽亚房间</td><td>155×170</td><td class="npcs">-</td></tr><tr><td>阿法利亚临时营地</td><td>a2</td><td><b>副本门</b></td><td><code>Alfhlyra/D_Alfhlyra.map</code></td><td class="t-dungeongate">副本门</td><td>874×150</td><td class="npcs">-</td></tr><tr><td>阿法利亚临时营地</td><td>a3</td><td><b>副本门2</b></td><td><code>Alfhlyra/D_Alfhlyra2.map</code></td><td class="t-dungeongate">副本门</td><td>874×150</td><td class="npcs">-</td></tr><tr><td>阿法利亚临时营地</td><td>a4</td><td><b>副本门3</b></td><td><code>Alfhlyra/D_Alfhlyra3.map</code></td><td class="t-dungeongate">副本门</td><td>883×118</td><td class="npcs">-</td></tr><tr><td>阿法利亚临时营地</td><td>a5</td><td><b>通往艾尔文</b></td><td><code>Elvengard/Elven2Alfh.map</code></td><td class="t-normal">街道</td><td>779×128</td><td class="npcs">-</td></tr><tr><td>斯顿雪域</td><td>a0</td><td><b>斯顿雪域主街</b></td><td><code>StormPass/StormPass.map</code></td><td class="t-normal">街道</td><td>1063×222</td><td class="npcs">NPC(473,385), NPC(761,389), NPC(1569,680), NPC(777,798)</td></tr><tr><td>斯顿雪域</td><td>a1</td><td><b>赛丽亚房间</b></td><td><code>StormPass/Gate_Storm.map</code></td><td class="t-gate">赛丽亚房间</td><td>155×170</td><td class="npcs">-</td></tr><tr><td>斯顿雪域</td><td>a2</td><td><b>副本门</b></td><td><code>StormPass/D_StormPass.map</code></td><td class="t-dungeongate">副本门</td><td>840×131</td><td class="npcs">-</td></tr><tr><td>斯顿雪域</td><td>a3</td><td><b>副本门2</b></td><td><code>StormPass/D_StormPass2.map</code></td><td class="t-dungeongate">副本门</td><td>840×131</td><td class="npcs">-</td></tr><tr><td>根特</td><td>a0</td><td><b>市场街</b></td><td><code>Gent/Gent_Market.map</code></td><td class="t-normal">街道</td><td>1532×129</td><td class="npcs">NPC(389,182), NPC(1207,184)</td></tr><tr><td>根特</td><td>a1</td><td><b>工坊街</b></td><td><code>Gent/Gent_Workshop.map</code></td><td class="t-normal">街道</td><td>1978×121</td><td class="npcs">NPC(1593,190), NPC(528,202)</td></tr><tr><td>根特</td><td>a2</td><td><b>副本门1</b></td><td><code>Gent/Gent2Ant1.map</code></td><td class="t-dungeongate">副本门</td><td>985×60</td><td class="npcs">-</td></tr><tr><td>根特</td><td>a3</td><td><b>副本门2</b></td><td><code>Gent/Gent2Ant2.map</code></td><td class="t-dungeongate">副本门</td><td>985×60</td><td class="npcs">-</td></tr><tr><td>根特</td><td>a4</td><td><b>赛丽亚房间</b></td><td><code>Gent/Gate_Gent.map</code></td><td class="t-gate">赛丽亚房间</td><td>155×170</td><td class="npcs">-</td></tr><tr><td>根特</td><td>a5</td><td><b>皇宫</b></td><td><code>Gent/Imperial_Palace.map</code></td><td class="t-useprivatestore">可摆摊</td><td>883×26</td><td class="npcs">NPC(449,99), NPC(583,231)</td></tr></tbody></table>
+</div>
+</body></html>
