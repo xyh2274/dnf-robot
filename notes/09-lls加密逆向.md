@@ -1013,7 +1013,7 @@ game 日志对照（同一次登录）：
 真人在 MonitorLoginOK 之后：
   DisPatcher_SetIP::dispatch_sig      ← ★ 上报 mac/ip/mtu（假人缺）
   DB_LoadCharac::_sendResult          ← 加载角色
-  CUser::setCharacInfoDetail          ← charac_name(懸空城的夢)
+  CUser::setCharacInfoDetail          ← charac_name(<CHARACTER_A>)
   Inter_LoadCharac / Inter_LoadEtc
   → Users +1                          ★ 进入游戏世界
 

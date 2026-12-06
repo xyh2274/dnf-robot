@@ -283,7 +283,7 @@ systemctl stop dnf-robot && systemctl start robot-wine robot-proxy robot-import
 | `http_port` | 3100 | HTTP 管理面 |
 | `tcp_port` | 3101 | TCP 指令面 |
 | `proxy_port` | 3102 | 代理通道 |
-| `key` | `5A9B4B24610A...` | 通讯密钥，须与管理端 `Sys.json::RobotKey` 一致 |
+| `key` | `<ROBOT_LICENSE_KEY>` | 通讯密钥，须与管理端 `Sys.json::RobotKey` 一致 |
 | `max_robots` | 1000 | 授权上限（替代 `userAuth.json::max`） |
 | `channel_port` | 10011 | 游戏频道端口 |
 | `channel_host` | 127.0.0.1 | 游戏服地址 |
