@@ -11,7 +11,7 @@
 | **70 端服务端源码（717 文件）** | 本地 `tools/s3a3_src/`（未公开） | 验证协议结构、函数偏移 |
 | **86 端服务端（S4A12）** | https://codeberg.org/rewio/ServerS4A12 | 组队/副本完整实现，含 `PartyHandler.cs`、`PartyInfoNotiBuilder.cs` |
 | **rednf 源码** | 本地 `tools/rednf/source/` | 精确还原 `send_party_ipinfo`、`ResPeer` 分支、STUN 协议 |
-| **客户端逆向源码（40JP）** | 本地 `tools/40JP逆向源代码工程/`（577K 行 C++） | 验证客户端 UI 行为、NOTI 处理 |
+| **客户端逆向源码（40JP）** | **GitHub: https://github.com/aiwalkerstudio/rednf-client**（`knowledge/archive/40jp-reverse-source/`）| 逆向 DNF 日服客户端 ARAD.exe（2006-06-13），577K 行 C++ 还原源码；用于验证客户端 UI 行为、NOTI 处理 |
 
 ---
 
