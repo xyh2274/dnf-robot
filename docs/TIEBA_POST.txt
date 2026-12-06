@@ -1,0 +1,64 @@
+﻿【开源归档】DNF 台服假人系统 - Rust 实现（学习用，已停止开发）
+
+说明：
+这个项目仅用于学习 Rust（网络协议、加密算法、异步并发、逆向方法论），已停止开发，代码和笔记保持现状，不再维护。
+
+GitHub 地址：
+https://github.com/xyh2274/dnf-robot
+
+为什么开源：
+作者已经不再开发了，把 156 篇逆向笔记和 Rust 源码放出来，希望能给同样在折腾 DNF 私服、学习 Rust 的朋友一点参考。
+
+技术内容（学习导向）：
+1. LLS 协议 + 14 种加密算法（纯 Rust 从零实现）
+2. 假人客户端：1000+ 并发（Tokio）
+3. 假人组队（服务端 DP2 Lua 插件）
+4. relay 7200 副本同步协议破解
+5. Ghidra 逆向 + rednf 源码对照
+
+已知问题（未解决，供参考）：
+1. 跨机真人组队：P2P 打洞受 NAT 类型影响（nat_type=4 失败）
+2. 假人进副本打怪：relay 已通，AI 行为未完成
+
+参考资源：
+
+服务端源码与实现：
+1. 86 端 S4A12（组队完整实现）
+   https://codeberg.org/rewio/ServerS4A12
+2. 1995chen/dnf 一键端（Docker）
+   https://hub.docker.com/r/1995chen/dnf
+3. 台服 DNF 假人管理系统（Windows 原版）
+   https://pv.paijishu.net/archiver/tid-8046.html
+
+部署教程：
+1. 绿联 NAS 搭建 DNF 私服
+   https://club.ugnas.com/forum.php?mod=viewthread&tid=2523
+2. 飞牛 OS 部署
+   https://club.fnnas.com/forum.php?mod=viewthread&tid=44850
+3. B 站假人配置教程
+   https://www.bilibili.com/video/BV1vk2DBSEmB/
+4. 图文教程（jijianblog）
+   https://jijianblog.com/archives/536/
+
+社区情报：
+1. 台服 DNF 吧（精品贴）
+   https://tieba.baidu.com/f/good?kw=%CC%A8%B7%FEdnf
+2. 贴吧：搭建假人系统
+   https://tieba.baidu.com/p/8631814952
+
+仓库结构：
+robot/     Rust 假人客户端（src 25 个模块 + docs 27 篇）
+notes/     逆向笔记 156 篇 + 索引
+scripts/   辅助脚本（地图生成、名单生成）
+docs/      参考材料索引
+
+免责：
+1. 仅限私服/单机学习研究
+2. DNF 版权归 Neople/Nexon
+3. 禁止商业用途
+4. 笔记已脱敏（无真实账号/IP/密钥）
+
+求反馈（如果还有人在做）：
+1. 跨机组队 P2P 你们怎么解决的？（STUN、打洞、relay 策略）
+2. 假人进副本的怪物同步方案？（ACT12 的虚拟对端思路是否可行）
+3. 有没有更优雅的假人 AI 方案？
